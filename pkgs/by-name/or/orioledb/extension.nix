@@ -10,14 +10,13 @@
 
 postgresqlBuildExtension (finalAttrs: {
   pname = "orioledb";
-  # SQL extension version is 1.10, official version is beta18
-  version = "1.10-beta18";
+  version = "1.10.3";
 
   src = fetchFromGitHub {
     owner = "orioledb";
     repo = "orioledb";
-    tag = "beta18";
-    hash = "sha256-kmNfneISVhlD9Pmnl69pkiAX77MzpzyJQB/5wQ1wiZc=";
+    tag = "v${finalAttrs.version}";
+    hash = "sha256-fqIOSJqq/u2XdXgELtB27F5v+T5dpzVR3LL+zM9EXiY=";
   };
 
   buildInputs = postgresql.buildInputs ++ [

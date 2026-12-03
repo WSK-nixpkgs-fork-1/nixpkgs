@@ -1,42 +1,32 @@
 {
     "testing": {
-        "version": "7.3-rc5",
-        "hash": "sha256:1slzmxyadz75p6lbk373x1waapyr6ggm6mz999sy5xkmidzg5d1n",
+        "version": "7.4-rc5",
+        "hash": "sha256:0fdr9q6dgclkv6m60cnm6ili62pv2l5lfzjbbmvl73pgbshb0py9",
         "lts": false
     },
     "6.1": {
-        "version": "6.1.188",
-        "hash": "sha256:0fm3048h1c98gxhpwjprjc2jkrhhwaac1vw91hikbhh72g5hlkgd",
-        "lts": true
-    },
-    "5.15": {
-        "version": "5.15.221",
-        "hash": "sha256:130ll4gnj2779kpx8x4r6v28vnwjn4qdw9ksaq3f5vr8wphq4y60",
-        "lts": true
-    },
-    "5.10": {
-        "version": "5.10.270",
-        "hash": "sha256:1rzb9ms2v04gwwka7d8byaxrcfymlikslq36p1p1zsabn0ldawyy",
+        "version": "6.1.193",
+        "hash": "sha256:106dvns3mrdimzj45hib0irm1ql7vbhgdwhz8b2r38capjxpcwp4",
         "lts": true
     },
     "6.6": {
-        "version": "6.6.157",
-        "hash": "sha256:0c4c42qzr2vcbqglb9vq5q5vqv4mbqasq1n93j3vf288cg846jmp",
+        "version": "6.6.163",
+        "hash": "sha256:1226p76byvgwyxpy3rq1h0wzr5pv6hg4b9kazj7ra527c7p5gjh8",
         "lts": true
     },
     "6.12": {
-        "version": "6.12.111",
-        "hash": "sha256:044qhkby6dgrb4mmggk6j0m6dmlw96c9a7v0lq9gm221c9kxqncy",
+        "version": "6.12.120",
+        "hash": "sha256:095cj8r3wxbcqw8z9bsw746xc5gn58lji6xnl2db3fwza9jg7kh0",
         "lts": true
     },
     "6.18": {
-        "version": "6.18.54",
-        "hash": "sha256:1b5c7v7vxl27z3xrdnqxgyzdv2b8xy464majpv8bn0l1vl10pwwx",
+        "version": "6.18.66",
+        "hash": "sha256:1a8i328l9yv6gdawz23avdp47cshsrlshfp9d9jw0mmbrjmv887c",
         "lts": true
     },
-    "7.2": {
-        "version": "7.2.8",
-        "hash": "sha256:0h8rwp1zipb0szf3y05pbmqyscdi4902x239bid7rbfifflxbs0j",
+    "7.3": {
+        "version": "7.3.7",
+        "hash": "sha256:17g561ms26y8q1dxwvnmbp0y0zbvbq5spf90jgj5j3gr286bkjy4",
         "lts": false
     }
 }

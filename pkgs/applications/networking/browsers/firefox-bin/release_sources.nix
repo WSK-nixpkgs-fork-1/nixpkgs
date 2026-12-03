@@ -1,1859 +1,1859 @@
 {
-  version = "156.0.1";
+  version = "161.0.1";
   sources = [
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ach/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ach/firefox-161.0.1.tar.xz";
       locale = "ach";
       arch = "linux-x86_64";
-      sha256 = "bc28913fab1ba49817a572a2025377c035390686f7ad71a885129ed439ca67fc";
+      sha256 = "18f6b34b9c0104636147e197acc4945de7c601cf3c5b6d37c8c2dea7bc335bf1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/af/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/af/firefox-161.0.1.tar.xz";
       locale = "af";
       arch = "linux-x86_64";
-      sha256 = "061523d1805586d9055948e2e66c00cc703217791d4d90e16130d56e550c9cd3";
+      sha256 = "b3be756849585f075555ff4c95684c1045f6d78129a5f26f7dd0521f11692f2a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/an/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/an/firefox-161.0.1.tar.xz";
       locale = "an";
       arch = "linux-x86_64";
-      sha256 = "6aaa0b4b0912f6d83422ddccf866ec4e2dff9af97ccc982db55ed7799ff617f2";
+      sha256 = "6f19bc8610213b97c435d9aec340752386604f4534112a523482af2b7e52494b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ar/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ar/firefox-161.0.1.tar.xz";
       locale = "ar";
       arch = "linux-x86_64";
-      sha256 = "18d460324228e445b3a38af51b4f71c216d6bc688a660237b574f2b4e119482c";
+      sha256 = "0ae71f95369201c784a917eafa9bc72088a8279cc0f9d247744a508b7b2b7dbf";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ast/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ast/firefox-161.0.1.tar.xz";
       locale = "ast";
       arch = "linux-x86_64";
-      sha256 = "09668a693a71bf2d00d420649f11c6eb46a5a61fc7670b20e8f235712df47065";
+      sha256 = "f402d04d13b47901d903ac6d0976cd8becb7ee1610358d82731027cf9aaadfc4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/az/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/az/firefox-161.0.1.tar.xz";
       locale = "az";
       arch = "linux-x86_64";
-      sha256 = "9b13ba3c82fda215e803d8bf5c1068960f63601af3f5e5d3c87846cd3218c2e1";
+      sha256 = "fdf5a4123d3a04c298432d828870011a9d20cfbe18f6a35e447dc1d48c424562";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/be/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/be/firefox-161.0.1.tar.xz";
       locale = "be";
       arch = "linux-x86_64";
-      sha256 = "d48611af2ff211207bd06db821c4859f48513db94f63ae0b9f39ae01638251f7";
+      sha256 = "49b6dbf7a1bbacc1bda84e0b11db811eaae5175f25346067b250879684fb894e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/bg/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/bg/firefox-161.0.1.tar.xz";
       locale = "bg";
       arch = "linux-x86_64";
-      sha256 = "8a7fa7ceba42e8ef21441dba87a33c13f37bcb34209cdab986971f6e4e5db7ff";
+      sha256 = "09614f80e6b63c71d650052d1e40cbd1cb70ebadf48e808a806917e3b71722e3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/bn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/bn/firefox-161.0.1.tar.xz";
       locale = "bn";
       arch = "linux-x86_64";
-      sha256 = "85a7fc72a99895401031ab5e9b1a09ec356179b0503c8caf0cbcbbe5f5050742";
+      sha256 = "ce943a035376307b4155d55b473619c13487772cf9ee1543facc51e7e1f28c02";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/br/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/br/firefox-161.0.1.tar.xz";
       locale = "br";
       arch = "linux-x86_64";
-      sha256 = "ec2b139cb880702b525740bb45785d528a0d5a735586991d720ee5a52519b034";
+      sha256 = "a23beb7d28a725d94ff8c6952731af52f1997c5321f78f1b776798ffd5ee8a3d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/bs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/bs/firefox-161.0.1.tar.xz";
       locale = "bs";
       arch = "linux-x86_64";
-      sha256 = "ce3ea53be5f073b59803eb9ca21d8a7fec0193c63b71bcc3cb97f6c5876e12c2";
+      sha256 = "fdbf1f26940365c892b15c9f6d057045f186c7783fe2cb4b99c50c03d77412ec";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ca-valencia/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ca-valencia/firefox-161.0.1.tar.xz";
       locale = "ca-valencia";
       arch = "linux-x86_64";
-      sha256 = "704389fccaac0b582fa80a7ae580c66b41b8cf6ced66cde729f338bb1cd6dc2d";
+      sha256 = "d8f6fa89922336a9990761a59140daff4603bd26602f11a0de4c07077066c9f2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ca/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ca/firefox-161.0.1.tar.xz";
       locale = "ca";
       arch = "linux-x86_64";
-      sha256 = "c685c6c5564f8e010a29990ce80b93611f4d5f51a481518aa076331e27237d90";
+      sha256 = "d3195f3731c227c7c9e4a875b65c5a802ce00679633fbe764f7cd920a0c231bd";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/cak/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/cak/firefox-161.0.1.tar.xz";
       locale = "cak";
       arch = "linux-x86_64";
-      sha256 = "4f838a1901b7303407a5956dc35b56c2478e213d9592b4d62c7a73e35a223f30";
+      sha256 = "402ea0f7f6c7238a34f7f19b6b29b6e86c7c65cea5cd3eee34918cfefb7b58fd";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/cs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/cs/firefox-161.0.1.tar.xz";
       locale = "cs";
       arch = "linux-x86_64";
-      sha256 = "578609b54de98b512ea2b8a477ddbae32ae0bea0fd0c7d64e33e11afe34b19f5";
+      sha256 = "095fa6539cdbfd76420b817f0cef6c78c6c934489c390abafad470b9fd9296a5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/cy/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/cy/firefox-161.0.1.tar.xz";
       locale = "cy";
       arch = "linux-x86_64";
-      sha256 = "86e959ae0e4b20101be726e97ad6cce9771379ce8549e16543db548ad06e9c74";
+      sha256 = "01180edbf43c8d60c852d30ef259df29b3323b8443224cd91231b611d63138e4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/da/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/da/firefox-161.0.1.tar.xz";
       locale = "da";
       arch = "linux-x86_64";
-      sha256 = "9922557736c0b71a9d883acf85c1ce60aae6e77f88f3f4aec0f6a21ae74f2360";
+      sha256 = "88cc017f36eb6e56545a36110c9bddee0502e6fe8faca41bf3fbc63baf4b0cee";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/de/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/de/firefox-161.0.1.tar.xz";
       locale = "de";
       arch = "linux-x86_64";
-      sha256 = "8ec1ee4db26d63fdbd45523d6d5b76947be7a6df5c7d842955cbc67c575cc67b";
+      sha256 = "85a9083b17f0afa9be949103801b616a3d330fb0a9aa32fe68b9c0ea7344aa02";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/dsb/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/dsb/firefox-161.0.1.tar.xz";
       locale = "dsb";
       arch = "linux-x86_64";
-      sha256 = "c69277b7f9fcd005d4cb1117e72ac42a73ec73b3c2ec71a757074c165dd370be";
+      sha256 = "a0d4fd6bc5e90d90da05117b28a20f0c9ded3bfb67f54b5b0d6df8e2e864b293";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/el/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/el/firefox-161.0.1.tar.xz";
       locale = "el";
       arch = "linux-x86_64";
-      sha256 = "5b5787b810d75007f2692e6e56b8140dc98284c399f54dac67094c2d8cb90677";
+      sha256 = "1b4409f7b91f7ab564644f1f762e94c0bf121544cc479cef770a2d2c0aa23db0";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/en-CA/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/en-CA/firefox-161.0.1.tar.xz";
       locale = "en-CA";
       arch = "linux-x86_64";
-      sha256 = "da40da4a037ecff973136c425a45b8e698c5768544ff4d059ac0c28d77000e3a";
+      sha256 = "8046980e0ef94e257ccce189e820f83131400db748c84b264e6076b26a02d9b7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/en-GB/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/en-GB/firefox-161.0.1.tar.xz";
       locale = "en-GB";
       arch = "linux-x86_64";
-      sha256 = "b26ec28a12680867737156a640e7a0c2b40555a20624cec4a05805ec93f3f1a9";
+      sha256 = "5e603b87b2a552a91cd3919acd715ddc745ce173dcc6d9c569bb9764a0fd4499";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/en-US/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/en-US/firefox-161.0.1.tar.xz";
       locale = "en-US";
       arch = "linux-x86_64";
-      sha256 = "7405c0487fa3e517c1e20e5aec0ed14014185dad6357d99a59b53f65acb10ed6";
+      sha256 = "9ea2b36e5d7e5d2b73893d632dee3a74a6d3f35216a2f609b938cb1a8f5f91e9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/eo/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/eo/firefox-161.0.1.tar.xz";
       locale = "eo";
       arch = "linux-x86_64";
-      sha256 = "33939a598377ce820ade83bbdbadffb44f3b77df83dddf2a9b7ec16f614c7c7a";
+      sha256 = "ca6371e39a6c9adfccd9c0048fa89b6427314d6d8b17377ac73593425744e55a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/es-AR/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/es-AR/firefox-161.0.1.tar.xz";
       locale = "es-AR";
       arch = "linux-x86_64";
-      sha256 = "ef44b41a1ab75c8a5e17932b1d57c524cc392e46f620e7d6647470cd7f096a99";
+      sha256 = "f9f08d4a7ce1590f260e54af98993fa0fda544288a197bdc93f7f02afa943802";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/es-CL/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/es-CL/firefox-161.0.1.tar.xz";
       locale = "es-CL";
       arch = "linux-x86_64";
-      sha256 = "3050003eb208b0f6bc4c81bda41f3f40a4295c2cdb61ada57fa13e297d1cd738";
+      sha256 = "e609b87547cdbeb6e895651abf6f8ae4c59deeb5ecc225507ad684206f821482";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/es-ES/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/es-ES/firefox-161.0.1.tar.xz";
       locale = "es-ES";
       arch = "linux-x86_64";
-      sha256 = "c385799cf12199f9d46cdf3aa4a67745d15967e66b43b505ccade6bd9c0ff08c";
+      sha256 = "df1b919b35ac17e1bb39cc93c9aa78880c57e1e1a014de51eb35681a813a7fee";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/es-MX/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/es-MX/firefox-161.0.1.tar.xz";
       locale = "es-MX";
       arch = "linux-x86_64";
-      sha256 = "4dbdda659a7f4f5d5b47218b1dd4b9bf1dba402d8a3a7c49d8c3483c5162150a";
+      sha256 = "9efce0551c801ba8e711d1910199561863bc7839dedd1399d2640164c2780fa1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/et/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/et/firefox-161.0.1.tar.xz";
       locale = "et";
       arch = "linux-x86_64";
-      sha256 = "765a117b6500c88843afd545707677e30de98ba61700d9b633c9587142dab992";
+      sha256 = "0f25a57ba711d2cb8c1a729395683e3b5407ce87e0b9a1116f8bafac9e889c46";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/eu/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/eu/firefox-161.0.1.tar.xz";
       locale = "eu";
       arch = "linux-x86_64";
-      sha256 = "c9ef89d52026f2c4fff16d39da21289bb9262a2f3d5bcce55ff6a68250728dc7";
+      sha256 = "da78244d5cd68681858c2878490cdd56e79a3b59097353f6fe0c66e558b93ef6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/fa/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/fa/firefox-161.0.1.tar.xz";
       locale = "fa";
       arch = "linux-x86_64";
-      sha256 = "2cb946e45ad2a8a9e26f9934f9cf679cb2a8e5a2cde56ffa341fa971906aad23";
+      sha256 = "b0d51272293aa1ce689bd9c2f8a5e25a1548cdf321a5c431a42b0b66f637c33a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ff/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ff/firefox-161.0.1.tar.xz";
       locale = "ff";
       arch = "linux-x86_64";
-      sha256 = "cdd6fabfd3e5663225e5fec8f60ad1a45b8dc1c671d2921f4d53eb035644bf42";
+      sha256 = "9d040b65b13a7266e1f7dac61ed3933e4b417cb2bf9ee2c9ed558f0ff02b4e1b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/fi/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/fi/firefox-161.0.1.tar.xz";
       locale = "fi";
       arch = "linux-x86_64";
-      sha256 = "97976b952322a5c28d6eb40d888233a3d76506b700fc7078c38ffb9c699dfa97";
+      sha256 = "ad9da1ec813c89e20b45fb3889bb7254cc5a769fb0cb64396939a204ed1e0bea";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/fr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/fr/firefox-161.0.1.tar.xz";
       locale = "fr";
       arch = "linux-x86_64";
-      sha256 = "6730b064d411edb063d85eadf58edab4fa9682682f4f78aa59a2f74c8a671a98";
+      sha256 = "0be41efda8eeb88a18142243f29cce70278f8061f0826b03dff5dd0d20539863";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/fur/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/fur/firefox-161.0.1.tar.xz";
       locale = "fur";
       arch = "linux-x86_64";
-      sha256 = "3722c2b725bd09e765fb7fd9787f53e8f180770f41993ce4ca90d5961a3f9b5d";
+      sha256 = "8ec7ea09466d4f8e11a3533565ba98d42871425976844e28bdc957bf87831ff4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/fy-NL/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/fy-NL/firefox-161.0.1.tar.xz";
       locale = "fy-NL";
       arch = "linux-x86_64";
-      sha256 = "a50bb18a91790713e832c668775043eea83caaee8a411da4e6091851947e704c";
+      sha256 = "873b34bd300a9ddb448ccf3620cbd779b85e284986be8b0a3b7143d3e6f53e53";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ga-IE/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ga-IE/firefox-161.0.1.tar.xz";
       locale = "ga-IE";
       arch = "linux-x86_64";
-      sha256 = "0d39e8de506b22eb0a4bb41920dd87c1d0707e939dbd70ac40ae7d3ed6f843b9";
+      sha256 = "a686af85ea4458b5bf5b4c286b958bf7ac3eef8a6a25710aaefc7c58bc9ac647";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/gd/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/gd/firefox-161.0.1.tar.xz";
       locale = "gd";
       arch = "linux-x86_64";
-      sha256 = "018ff7ed9584bae9630a6d01a84edf002851b644a50cea70278af47711d3c945";
+      sha256 = "0c4bf5ffc1085c099d55420841c452c4c377116ddce949fc5b0f5a556e63cce1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/gl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/gl/firefox-161.0.1.tar.xz";
       locale = "gl";
       arch = "linux-x86_64";
-      sha256 = "56df8e22bfef460a0280d71153d3cca60069ac50dde3f6b8599c660e725ce5a1";
+      sha256 = "7f2be2964f5094e3af1520c53753cc43cf1a99057ef6e47dcd0013f59358a7b2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/gn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/gn/firefox-161.0.1.tar.xz";
       locale = "gn";
       arch = "linux-x86_64";
-      sha256 = "bc0179f44b640dbd3961c3017d6ad0659d642484a1c1504b1b54d259b2a02858";
+      sha256 = "bdd299a5c7e366cd0c998a1f7e912000b60b4b771b8550b60cb2e71284be2846";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/gu-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/gu-IN/firefox-161.0.1.tar.xz";
       locale = "gu-IN";
       arch = "linux-x86_64";
-      sha256 = "42d66ba387189c853bd613e531a02645ac132af3b4e84f90f31c4846c1849e58";
+      sha256 = "d3c8a07873bf1b12c148c554a3be6dd01cf1870753f4045e936826ba0047edc8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/he/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/he/firefox-161.0.1.tar.xz";
       locale = "he";
       arch = "linux-x86_64";
-      sha256 = "bd1954c565a8ff21c6a9ad5507a613f446f71d8caf9a0c33d54b0456a074f195";
+      sha256 = "cdc128aedb0ca22745ccdeefaa32c478f0b1910d912b1ef381a5b49300c4217c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/hi-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/hi-IN/firefox-161.0.1.tar.xz";
       locale = "hi-IN";
       arch = "linux-x86_64";
-      sha256 = "52f068013ffc9c3deefdf95627948d3577a53dfa61eba740ed94fa93a0f36e20";
+      sha256 = "63a596ec2cbb2b2aae3c4a9a076af310c898203645429a9003b028272c69af26";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/hr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/hr/firefox-161.0.1.tar.xz";
       locale = "hr";
       arch = "linux-x86_64";
-      sha256 = "6cd9e438e10723f2654269b9b36922990e7a16b631ea75948df0601c704b2350";
+      sha256 = "c4dea3467d0d026628445fc396f6fcdf7577db4a2053ec48e526ef17979fc98a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/hsb/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/hsb/firefox-161.0.1.tar.xz";
       locale = "hsb";
       arch = "linux-x86_64";
-      sha256 = "17284888b277121f5bba401859e64685caa56e206bf37446505a1fc63e561a6c";
+      sha256 = "546704e5a2a3a0022e6edc61166ce9caf27ac0b18c4d24a684f82fe6f7c16a20";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/hu/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/hu/firefox-161.0.1.tar.xz";
       locale = "hu";
       arch = "linux-x86_64";
-      sha256 = "bb05a1e77f7b97d3cbebaec6457f121b0153a1813acbcbd1d712d920a0cea1da";
+      sha256 = "57bcb9ca8532f316680b6306824b0e5c045bb905c1d8012eefc1907896a0f491";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/hy-AM/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/hy-AM/firefox-161.0.1.tar.xz";
       locale = "hy-AM";
       arch = "linux-x86_64";
-      sha256 = "e648d9e5ff58ec341f741092951f26e364b5099e1635d2f9c93c8c9da24346a2";
+      sha256 = "11e906b9d646341de402f2563f644d8b98371220a281e4b9cf7ce9e037391cb8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ia/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ia/firefox-161.0.1.tar.xz";
       locale = "ia";
       arch = "linux-x86_64";
-      sha256 = "57d394ac63b25294e368c7af2455cdd5e9844c95e70ffa41b0c197e29c2d2708";
+      sha256 = "74966d084ebb87bc01daa35293056bd5ce037f166d0cb7c33a85c32ad59327d9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/id/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/id/firefox-161.0.1.tar.xz";
       locale = "id";
       arch = "linux-x86_64";
-      sha256 = "299958cd298dd00477d1907aac7db569364c5420d8dc87fd4f414be44cb6cd87";
+      sha256 = "79b2fe90b2340bbe7b7d0ec5a6adc2093c951a36a425b5853cf9ed7fb7e5da17";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/is/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/is/firefox-161.0.1.tar.xz";
       locale = "is";
       arch = "linux-x86_64";
-      sha256 = "e6ce6c8c1afa8fb153f5671462e7747ce412eb2bee105bea51c0e7eec84aaaa9";
+      sha256 = "3ec4b6d1e2278204ff6e63331be77b75449a8bc9a964fc4fd156112295f90b34";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/it/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/it/firefox-161.0.1.tar.xz";
       locale = "it";
       arch = "linux-x86_64";
-      sha256 = "fd4f8b9232b573d5320016d315dae4fd05f5698bc5b74889416d1a36e06909f0";
+      sha256 = "bae87c9f11b462641524bc6601530e4167cc5d1666374e9730eaecbfd5cd9e38";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ja/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ja/firefox-161.0.1.tar.xz";
       locale = "ja";
       arch = "linux-x86_64";
-      sha256 = "0009ce1678015a6c6bc8dd3377feb2d08e4a46e336b320b2c0616fbe12bbfde7";
+      sha256 = "170f29c44e8f2d4929e7b3e082220860a9753d8848ae42a37aa93856288d34a7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ka/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ka/firefox-161.0.1.tar.xz";
       locale = "ka";
       arch = "linux-x86_64";
-      sha256 = "faed623c2bc36030666bbaa121501f0d57a06c5f350f6e03ad41fbc50c370f5e";
+      sha256 = "111aedb6ab4b3736c13e3882994938d5b7160c5ad03a4cff3ca09c707ddb77a7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/kab/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/kab/firefox-161.0.1.tar.xz";
       locale = "kab";
       arch = "linux-x86_64";
-      sha256 = "991b733f58b7dd9215b761e70b52b2b887c19a93ebaef06877b9f9238e7597f4";
+      sha256 = "7ccee3af680944233683e6eecc2996f2dfa2372026504d7836daf9ca7bab7be6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/kk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/kk/firefox-161.0.1.tar.xz";
       locale = "kk";
       arch = "linux-x86_64";
-      sha256 = "fb9fbaf3f2056046ad4567320134f34f25714a6811aec62661ebd9d019a84354";
+      sha256 = "5b04a7fe84b53eb4ae24408b93eaabccd60dd156a7f419262f5a4ed70cedb69b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/km/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/km/firefox-161.0.1.tar.xz";
       locale = "km";
       arch = "linux-x86_64";
-      sha256 = "e41547e0ac0a5fbc988aeaf9d7b2cb9cd03ef25dd3c30d95da984aa2986580ed";
+      sha256 = "8914279cc9dd3e6c1d17ef1b461c12c095215ee7e90c03e13061f8f011957f05";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/kn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/kn/firefox-161.0.1.tar.xz";
       locale = "kn";
       arch = "linux-x86_64";
-      sha256 = "3e4421ebc3600356781113cc7302e4d8367d3cef79ab71ead89bda6890f95547";
+      sha256 = "ddbb3397ebd50c22df95ee823a374d363b1dd2c63766eae1c29c5d6435b35575";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ko/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ko/firefox-161.0.1.tar.xz";
       locale = "ko";
       arch = "linux-x86_64";
-      sha256 = "847a650629955fb2b889be0f07ad8aad54b67622c8b2442e846eb71718881a3c";
+      sha256 = "62d5a124efc6ae705189af193e059256d879bc5cf73fe4b7515616df275559c6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/lij/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/lij/firefox-161.0.1.tar.xz";
       locale = "lij";
       arch = "linux-x86_64";
-      sha256 = "48af33e96b9d80e050c4b948f349a974dfd4e65f43b9b318785a39db9d29bd8a";
+      sha256 = "4a976e123dbfdf48632102ed12ea56ba3048f74abe3c2ac7a1e1f4a9b6908c7a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/lt/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/lt/firefox-161.0.1.tar.xz";
       locale = "lt";
       arch = "linux-x86_64";
-      sha256 = "2ae8c7ab433965247f5c2cfcc7965bbf780348dd7f56a8caf0203dd32ff9afba";
+      sha256 = "a56aa543c36cfb13d9f99307601b0d24490c59332c22172810252b92dd706904";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/lv/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/lv/firefox-161.0.1.tar.xz";
       locale = "lv";
       arch = "linux-x86_64";
-      sha256 = "5ce969486f518bdb707fe793943dedc9b3e321eb998c212189b14ab41beec670";
+      sha256 = "2bc33137c170c713b8813b5ad3614f1256acaca76c7b38ec08f02f957ad5b6f5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/mk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/mk/firefox-161.0.1.tar.xz";
       locale = "mk";
       arch = "linux-x86_64";
-      sha256 = "1c62e41d5abbbf745368ba91304c93b312142cdafbc826c8e986e4219c635914";
+      sha256 = "51f5a24c46d9d63bc95b2ba1bf0327a27d70d3deb0968a3f8a8adf215326263b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/mr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/mr/firefox-161.0.1.tar.xz";
       locale = "mr";
       arch = "linux-x86_64";
-      sha256 = "b0c1185754669edf716fd2ecd960c4abbb2fdbc149629543b99e43a66c7360d9";
+      sha256 = "1be3ea7503d4e7f700dd48d66e01e7389cc42335543f583c704371dc3338f31b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ms/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ms/firefox-161.0.1.tar.xz";
       locale = "ms";
       arch = "linux-x86_64";
-      sha256 = "121041039342c2e4d747591b7b79322071f4b084bc20f89d33cdbc6edb7cd13c";
+      sha256 = "15001710a35fb6010a69750e45aa482e93eac5933d31e1bd9dcabdbf442b2aa8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/my/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/my/firefox-161.0.1.tar.xz";
       locale = "my";
       arch = "linux-x86_64";
-      sha256 = "2607093c8e5b8b257087f4ffebef549ee44cb5718e9c1b61a362b22aebb55442";
+      sha256 = "44c248204e2f4625c6923ee1097e1c62a687463aa52d39034275c6559381ba25";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/nb-NO/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/nb-NO/firefox-161.0.1.tar.xz";
       locale = "nb-NO";
       arch = "linux-x86_64";
-      sha256 = "5088e0992fb2d0fe94f1be141929958aee1897abb4728a98328b28ab605c1cff";
+      sha256 = "a633198c86d3f05e6813cbe0d98d25475038c277344c833924a98f8d76eb5f5c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ne-NP/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ne-NP/firefox-161.0.1.tar.xz";
       locale = "ne-NP";
       arch = "linux-x86_64";
-      sha256 = "fb79b3f8c200c479888b4f284e1c771ea387c25c3a66ddf4226dc6a26bb4c592";
+      sha256 = "b8987227a9aa5c649fd28977e020349115c67b33403611220f97763554380e2d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/nl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/nl/firefox-161.0.1.tar.xz";
       locale = "nl";
       arch = "linux-x86_64";
-      sha256 = "71675bcc2bfdeac634b36b5e1c3105cdaf58586660805297d251a94f1cc6920e";
+      sha256 = "a933657a7df7835fd19a5dfabd6fa70a51deb725f87942efef189689566918e6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/nn-NO/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/nn-NO/firefox-161.0.1.tar.xz";
       locale = "nn-NO";
       arch = "linux-x86_64";
-      sha256 = "e6a62be4c2b6fa2c337f27308b18cbc2f75c07fda764f758a753f2f43f653e41";
+      sha256 = "6d16e46cc7efb82c62bde09a7127df7d1f87d0888ff792124b67882d18be9725";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/oc/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/oc/firefox-161.0.1.tar.xz";
       locale = "oc";
       arch = "linux-x86_64";
-      sha256 = "f9e0c7056bf9e346445e945bc0a9a16bba22595f5ea05dbd9cbb3240aa7e8dfd";
+      sha256 = "6cea5e9485a755be9526d9f5cebe088bc682cf5afcd036a0ae5369cbc9cd0052";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/pa-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/pa-IN/firefox-161.0.1.tar.xz";
       locale = "pa-IN";
       arch = "linux-x86_64";
-      sha256 = "27dd0830e3c57a26167e21886ba310ee3effc3c582a3f7db67965a9c3b9b6eb9";
+      sha256 = "c09ed5dbdf103bdf0bcd21fb8500bde1ee026de0b53a6655aecd6a99fa4e6548";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/pl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/pl/firefox-161.0.1.tar.xz";
       locale = "pl";
       arch = "linux-x86_64";
-      sha256 = "6b370c590e5269f40a15a17d1f74ffcb27c3887d94ff6b370b17fc42b959d868";
+      sha256 = "e664e4711b0bb37aecf66f63884481b123b2e611f3c6f0b1b62d4d51040cee08";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/pt-BR/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/pt-BR/firefox-161.0.1.tar.xz";
       locale = "pt-BR";
       arch = "linux-x86_64";
-      sha256 = "d1cbabf849dde59933d95baa2ccfa4574b00f536cb84bb2c6277bd89f6b3d506";
+      sha256 = "896f7b5fd3589ff430c7a54096bf85b452788ff96d4a758dbfcd9041b40274b5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/pt-PT/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/pt-PT/firefox-161.0.1.tar.xz";
       locale = "pt-PT";
       arch = "linux-x86_64";
-      sha256 = "283037aa5cfcbc44c4b4f7ad615f36a3da78f18dada4dadf4d8f303424f44dde";
+      sha256 = "dbecb429cda2f6007c282299d23f464b2201db2aa5a08cc9ac79c2ea63cc8464";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/rm/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/rm/firefox-161.0.1.tar.xz";
       locale = "rm";
       arch = "linux-x86_64";
-      sha256 = "8b9253f5bd8335d2e3fcdd032e222465080c88d034b691a29c0d68e359e73f78";
+      sha256 = "30dcfc36d5593a8f63853c10fd496f4716a9644e88c1b9953dbcc551376105af";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ro/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ro/firefox-161.0.1.tar.xz";
       locale = "ro";
       arch = "linux-x86_64";
-      sha256 = "2f6b63c171002fb1a4f19931f5893477c6a8d23559c4d50b7f66ab2471bb3fe2";
+      sha256 = "7781f4d51290bd099072ce7f4ff93e67b6f292905398950d0086b9cdf6d9501d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ru/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ru/firefox-161.0.1.tar.xz";
       locale = "ru";
       arch = "linux-x86_64";
-      sha256 = "4188bcae247ac5c821f7f30230b1e391520c3c16ee07b87f49425459c278f721";
+      sha256 = "256847d98c4f140154646621d6543c9d5df9fe883fc6d831b22d5bd61a9b327d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sat/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sat/firefox-161.0.1.tar.xz";
       locale = "sat";
       arch = "linux-x86_64";
-      sha256 = "421b981b06b7cfab976f408858c28defc1d5166981b184f5ce9c02769bc9c362";
+      sha256 = "6ec0be00b4e261e4f95d0c8916c7e3e6df652685331f2a88c2b062de82cf9690";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sc/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sc/firefox-161.0.1.tar.xz";
       locale = "sc";
       arch = "linux-x86_64";
-      sha256 = "ff27dc99e8d598d92a25bc0f9d60abddc2191110d94509b60c68de5935a3b4bf";
+      sha256 = "6a7734144957be18c87a068bc423371008bfc85b3f1f0638fc1d7ee6959f4400";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sco/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sco/firefox-161.0.1.tar.xz";
       locale = "sco";
       arch = "linux-x86_64";
-      sha256 = "206bc979a39105e7d85190b71b82c7b0debbe4219030c4276a75ecf8f14c7f43";
+      sha256 = "2935c2554a78e4d269f28d90471bf2935e830303328cbd3b1fed02cca2c4aeb0";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/si/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/si/firefox-161.0.1.tar.xz";
       locale = "si";
       arch = "linux-x86_64";
-      sha256 = "d9767e001468682fd85134c32a83558f2f657a574ad03777e3c79e5b515f3cf3";
+      sha256 = "557f11bbfecf99f618504026d2e1be0179ac55dddd77864eeab1d8a1c524e5b8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sk/firefox-161.0.1.tar.xz";
       locale = "sk";
       arch = "linux-x86_64";
-      sha256 = "12f6733a410dbddbd5fab5f32ae4d1e675669c986c685d4566c8c50ad06136c3";
+      sha256 = "5d798727f729e579f52d048f94aef64264c1f0c6038fbfab31a522f5835847e2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/skr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/skr/firefox-161.0.1.tar.xz";
       locale = "skr";
       arch = "linux-x86_64";
-      sha256 = "f91d2ee2e86907445ffb9591156aea8e907b2932aa84bd61ea9e2bff76103441";
+      sha256 = "03658984af551d8cae7c9e658a5d6ae9ac1099ed74da93e8e5b57f9ed18f047f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sl/firefox-161.0.1.tar.xz";
       locale = "sl";
       arch = "linux-x86_64";
-      sha256 = "602e26d4ff1743371f002fac1a2ee845343fc7ba8bb20fb00484256adca973ca";
+      sha256 = "fc7eaec892b6247a861291ce490dcefe8c7a366135539496b5ea2cb9501957aa";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/son/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/son/firefox-161.0.1.tar.xz";
       locale = "son";
       arch = "linux-x86_64";
-      sha256 = "c6d63478dc63e8ca427b4264eb14714585476e802ffee3497dc5176fd3865368";
+      sha256 = "0563634ac245fd7566b311bf6eb907a1d4fd6508fbe7c6f85fa07a7bbfa01746";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sq/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sq/firefox-161.0.1.tar.xz";
       locale = "sq";
       arch = "linux-x86_64";
-      sha256 = "ace9ee5fed5e4dd69000aec1d5c5331ad5a0aeb8cf69f9af0ac2a131ccf6e353";
+      sha256 = "7e84c84321f037424469b93b02428facc1272d912b23f171eaf23911054ccae9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sr/firefox-161.0.1.tar.xz";
       locale = "sr";
       arch = "linux-x86_64";
-      sha256 = "e99d8b22113978a4e806107ca54a8e155a645046c6541f324282ca611f41dd13";
+      sha256 = "d67f7a10245e509f3b78eae9601f5a75c4711074aeb3885a31c760d82936a710";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/sv-SE/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/sv-SE/firefox-161.0.1.tar.xz";
       locale = "sv-SE";
       arch = "linux-x86_64";
-      sha256 = "c74ddb47e59b751b8d226b8b30dfa8bd25f29f6ab269abb930e13aa243ba8744";
+      sha256 = "80427225421ca5486c247c0e1a370f9a12d9a628d0fba7083109d53bf728eaca";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/szl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/szl/firefox-161.0.1.tar.xz";
       locale = "szl";
       arch = "linux-x86_64";
-      sha256 = "94120501e0a75e5daae26f2322319d10987a43a765ea5681f5bc9070fdd91a6d";
+      sha256 = "4b2b1e67a083173d59c678ca22dee0f58e0e311572c3e97d00c7c5d08e1c6a40";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ta/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ta/firefox-161.0.1.tar.xz";
       locale = "ta";
       arch = "linux-x86_64";
-      sha256 = "aa3b695c442a21b6bf2071244057059d828ea9e423261606f2ad4dbd5a3b2195";
+      sha256 = "a5348bc9c86082f835f70129e318870025f5556a417a10aea84736f945e39296";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/te/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/te/firefox-161.0.1.tar.xz";
       locale = "te";
       arch = "linux-x86_64";
-      sha256 = "f102d74e7a602e5bbe7b268c8385c08634646be229121235335a64c3247279ed";
+      sha256 = "456e2f3e5fae0054ef469566086bc545130a4bd9d5211286672c35721ac7b3ee";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/tg/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/tg/firefox-161.0.1.tar.xz";
       locale = "tg";
       arch = "linux-x86_64";
-      sha256 = "4a520a86921fb50781dbe3a3b349d82851831e8cc466602ed0e8829087f8e99a";
+      sha256 = "db7d1dc1672a726b9905d5f5a509cd013d2e99ae6f4db4ae068b380f46a2f364";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/th/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/th/firefox-161.0.1.tar.xz";
       locale = "th";
       arch = "linux-x86_64";
-      sha256 = "7f92deaac48c4a5e39cce72f3d1b8145aadf7910a08329331d40ee774dca697f";
+      sha256 = "c77091661a6188e1531f796cc7cd9f1d1816e6c0df2c6536db1473bab7e5b20c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/tl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/tl/firefox-161.0.1.tar.xz";
       locale = "tl";
       arch = "linux-x86_64";
-      sha256 = "329441fe796cee0c0d84dee1e9a4bc512821fcdd0eac3d47e51ea1857d286730";
+      sha256 = "0077f230d58dfcae90e07db3aae317d731e905ade503da2f21949d74f4d44bf3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/tr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/tr/firefox-161.0.1.tar.xz";
       locale = "tr";
       arch = "linux-x86_64";
-      sha256 = "8056dc38e92873fe21045e98bed9ea29bd43bccd89f075bbd8d20e42eeccd448";
+      sha256 = "41ab7f93b4ed74a496d5a4bb66b3cc3b110b4405a638fcea1a7c4fee1d1722f8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/trs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/trs/firefox-161.0.1.tar.xz";
       locale = "trs";
       arch = "linux-x86_64";
-      sha256 = "1d1633b3ef49b530a6a0452e348c798ec426fa155b558ebdc84cc7ab5dcf39f3";
+      sha256 = "2151a2c83ea5d2d77f06dd31a9e7fb43309d88d298f64fb3e50ae439306efe8c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/uk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/uk/firefox-161.0.1.tar.xz";
       locale = "uk";
       arch = "linux-x86_64";
-      sha256 = "6fb415cf25dd87f9e4e205011a8029e2c4845198781dbb1913c8915e9433fe5b";
+      sha256 = "d9eec6f9e7b454bb870c8d20752d95d4408164f0ffd34ebbaee699c454b6e741";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/ur/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/ur/firefox-161.0.1.tar.xz";
       locale = "ur";
       arch = "linux-x86_64";
-      sha256 = "4c52790a6ed0cea6a970ed9e1f84b8ff1afd44bb6bd807ca5f9ed3ee484567bd";
+      sha256 = "20478fb563cbcada43e78c8d88806c3cc14d40130ced57c79789b933df44b138";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/uz/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/uz/firefox-161.0.1.tar.xz";
       locale = "uz";
       arch = "linux-x86_64";
-      sha256 = "6e882d2565b28497211f42f6f94a5b30aee64c36dd81d458272b59522b217844";
+      sha256 = "8408b62b440774d75adc0aa7e395375381b6fa588a23576398fea3e320a62718";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/vi/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/vi/firefox-161.0.1.tar.xz";
       locale = "vi";
       arch = "linux-x86_64";
-      sha256 = "be233a6277da52b414e845e5d82fe042ae9bbad4b0bba04cdd7b5abcc3d139c5";
+      sha256 = "fded5ce6e78b5b538ca4d9bde0a9c6be57d41e01c31cb20d952623d3119474d4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/xh/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/xh/firefox-161.0.1.tar.xz";
       locale = "xh";
       arch = "linux-x86_64";
-      sha256 = "5f48edaa89c3559859334bb82345736cf4fdf5635b43476aa94637d6f0f75e4e";
+      sha256 = "0a76c3a17327787a8ec83686234cc506a595400b1ce2bad13a81ade3120a51c5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/zh-CN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/zh-CN/firefox-161.0.1.tar.xz";
       locale = "zh-CN";
       arch = "linux-x86_64";
-      sha256 = "2f7d52746cf96069cdb57e0f51dbb0e008c925c4b91b9338e99a85e51eee2e49";
+      sha256 = "50ea2873469999c7e5a4d1d93f8785c1a3cf98a6a922672f690a52bc3cd3b618";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-x86_64/zh-TW/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-x86_64/zh-TW/firefox-161.0.1.tar.xz";
       locale = "zh-TW";
       arch = "linux-x86_64";
-      sha256 = "cca03d272038644a3aa94418718af54bcb7fd2c13a2ffb4d126e14155f0393a9";
+      sha256 = "e7b10948ef478f1b9e38f739032c4c7de18193b03ae807c92958766c2c2f6ac2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ach/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ach/firefox-161.0.1.tar.xz";
       locale = "ach";
       arch = "linux-aarch64";
-      sha256 = "0cc55886071717f29d4bba57b6305d3c28612a1c9faa3784bc9b9d4e5de63d8b";
+      sha256 = "24f09d58aed1808c7aa9366b581b2d19693f25370c87fe234bdbaa450e11e0ed";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/af/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/af/firefox-161.0.1.tar.xz";
       locale = "af";
       arch = "linux-aarch64";
-      sha256 = "f2bc92e63c8a869adca3b43176c7aedfa303ac716df060837afa6e9e99e2cf1f";
+      sha256 = "171e8f6e43976caca0d2eadc1a8d00f16460f389f1ae7a3568c718de2eaefe18";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/an/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/an/firefox-161.0.1.tar.xz";
       locale = "an";
       arch = "linux-aarch64";
-      sha256 = "f3c394d2807413cb5d08f76610b09e6f5f22ae266a997357c8ad0457a78d37a9";
+      sha256 = "48500f3a2680b9aff667ec1a3e06ed9cd1568504814434b0e3bb5d7c40a64618";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ar/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ar/firefox-161.0.1.tar.xz";
       locale = "ar";
       arch = "linux-aarch64";
-      sha256 = "25873406973a34774b44654a3f453b9c1c39661ba2361e883cba8f7b485bd908";
+      sha256 = "b74d6bacdb235789264d52ef10cc46a2ae7c680f771b86e4a5a1ffbbd91fcd2c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ast/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ast/firefox-161.0.1.tar.xz";
       locale = "ast";
       arch = "linux-aarch64";
-      sha256 = "c14a709982e8d3b88f4a5d165c5423a08571ca25c20f7c0933eeabd4959e26a1";
+      sha256 = "0280d86cf51bbbb02be16b7f2099d2c0f04e294bdca1bcd6af896a930098c8c1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/az/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/az/firefox-161.0.1.tar.xz";
       locale = "az";
       arch = "linux-aarch64";
-      sha256 = "cad1616eb25680a6f1849ed63d827f01acda0ce1fcd136539e25379b37d52b58";
+      sha256 = "3ba0728f891405de43dfe6d1ad9fc097f0b6a329ee199b68d1a97ba82f07be03";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/be/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/be/firefox-161.0.1.tar.xz";
       locale = "be";
       arch = "linux-aarch64";
-      sha256 = "76a9e443c58a63e53fb7cb0377d2f9771578e001f1b0dbd03d2f5eaa0ca76c44";
+      sha256 = "52d08d0f15fd18b41aa9d5abc4d58d37600bf4b90bb6854168bab0e5c04044a8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/bg/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/bg/firefox-161.0.1.tar.xz";
       locale = "bg";
       arch = "linux-aarch64";
-      sha256 = "f52c30bf1541ba413ae7bcef3ba499b730ce8664316cfabd24073544a4dffcd0";
+      sha256 = "e98c630c349025600ddd46e7a1ea140c5787684a2e39b3d4158837145996ff53";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/bn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/bn/firefox-161.0.1.tar.xz";
       locale = "bn";
       arch = "linux-aarch64";
-      sha256 = "ee7822f039406efc444091ff4cd116e0cff1ba186e781561bdf9fafad94e19ad";
+      sha256 = "40c87d083d3c73b9b7b71e4f3ac5f50125de73a5ec4b1db999ec6b894add797a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/br/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/br/firefox-161.0.1.tar.xz";
       locale = "br";
       arch = "linux-aarch64";
-      sha256 = "6d100fc9c5dda405bdf1eff6762681ec1b3eb936b9df4fda817dd2b543354ac9";
+      sha256 = "2417166a0aab7f54cb2851bf24ddb7f882f9bb61800454ffed70e1cc1f89154c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/bs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/bs/firefox-161.0.1.tar.xz";
       locale = "bs";
       arch = "linux-aarch64";
-      sha256 = "942d1aecd0f25f2ee681c29c9f2a306f679dcbe217754dbdfdeb0dce412ce1e8";
+      sha256 = "da9d72162f4f6538634b90c3b14afeeaf4deaed2cdb4355d7694fa9029a13aaf";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ca-valencia/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ca-valencia/firefox-161.0.1.tar.xz";
       locale = "ca-valencia";
       arch = "linux-aarch64";
-      sha256 = "763ea81fe08aa913e92a4418b21fb4d858b1d80a7086ca04ce94a3bd8a216bc6";
+      sha256 = "2e0dd6093b3f12610801e285af341ea7fd6a7e71aeaa7dfa9d7d7558098fb8cb";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ca/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ca/firefox-161.0.1.tar.xz";
       locale = "ca";
       arch = "linux-aarch64";
-      sha256 = "6094b006ba6452484911da299d89b3e41a17df216566c6142673f604c28c0313";
+      sha256 = "7cc480cb4d77d5ef8e91edefa81ceb290b75f6f93338dc254f6ed7428daf04a3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/cak/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/cak/firefox-161.0.1.tar.xz";
       locale = "cak";
       arch = "linux-aarch64";
-      sha256 = "521fa3a51cbb04837fee3c2179ebf80e82e57bebb8fe96c12ebabee86dcb6dcf";
+      sha256 = "4df8805b7fe3819ac063ad9be9443ef77cd355dba80dc2b3f92d96fbeadb2e4d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/cs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/cs/firefox-161.0.1.tar.xz";
       locale = "cs";
       arch = "linux-aarch64";
-      sha256 = "2ebac1c5182aa82dc34b998c142d359eb9f3443e1002541cec99fb8cd8e2b71c";
+      sha256 = "0cefbbb7a9ea7055fa4681f1f4442d7e6e2bac66e4f96bbd30c82d0d1c7f7d81";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/cy/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/cy/firefox-161.0.1.tar.xz";
       locale = "cy";
       arch = "linux-aarch64";
-      sha256 = "ca8877268ebf72e9be14a7d777471865123f0966c35ad8f69c25822ea41adc69";
+      sha256 = "1bea1e38a907bfead26ddab6a9f045582c992008cc72d02df2ff76537f80d584";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/da/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/da/firefox-161.0.1.tar.xz";
       locale = "da";
       arch = "linux-aarch64";
-      sha256 = "c5a8d101b95e409a6a4de92bac37175f108bdde10f97a60a82179b3b1bed39b0";
+      sha256 = "88e6e5fe66a1299a254e1936c4b925692d37542737d19cbd3fe9fe0206fa91a5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/de/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/de/firefox-161.0.1.tar.xz";
       locale = "de";
       arch = "linux-aarch64";
-      sha256 = "63d4949b03734f0fe0273ef3dce31d5a0089e234567dc67eae6c7f06bf532d77";
+      sha256 = "4e8492f23265a85d217db330357239a7c2535fe0b512e8b7ca82266738429399";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/dsb/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/dsb/firefox-161.0.1.tar.xz";
       locale = "dsb";
       arch = "linux-aarch64";
-      sha256 = "7693af6fb385cdecef4385186dfaad020d42fb57642e63093daaca84e4780a3e";
+      sha256 = "1652745c24fb23f68db81a3ae9a531314cecbcbf8c24622467c5d9ff26a57e7a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/el/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/el/firefox-161.0.1.tar.xz";
       locale = "el";
       arch = "linux-aarch64";
-      sha256 = "fd7aa6f729357d87560f7a7472c7e05e9d58ebc8cc66730a078b6ad7dba8d860";
+      sha256 = "d9935d82ea0ac6a16d848d5327d71764871f860233828ad7cc670d41411ae508";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/en-CA/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/en-CA/firefox-161.0.1.tar.xz";
       locale = "en-CA";
       arch = "linux-aarch64";
-      sha256 = "7d85a46fea135b73a634ffbfb57b6390e2a74c9e63a2e8d905c3946aafd32c34";
+      sha256 = "aec65db88bcca1af5dff16bed11c4c2d0643d9bb733379843bb8d372ebee5fcf";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/en-GB/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/en-GB/firefox-161.0.1.tar.xz";
       locale = "en-GB";
       arch = "linux-aarch64";
-      sha256 = "e2df1769ba5af8ce438bc079c55343783d7089ced007e9e3dcb0e81899a89fb1";
+      sha256 = "5f930770aaac7327fbbc162b8602f91471cfdf1727e9d0e7758ebe8b2cdef1a7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/en-US/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/en-US/firefox-161.0.1.tar.xz";
       locale = "en-US";
       arch = "linux-aarch64";
-      sha256 = "ab705ced251327e99e71493ca55698c9b7c07c5eb219ff2bfd3fe497a6b0f78c";
+      sha256 = "8823be72d0b519f73061d3010728d6eaf2be49ab5c28b310c59cd9efbd391a6d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/eo/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/eo/firefox-161.0.1.tar.xz";
       locale = "eo";
       arch = "linux-aarch64";
-      sha256 = "783d7738d1648bcac1621e663d9cf1092bac5ec33e103092d0df4bc79c98dfd6";
+      sha256 = "20af6bf6f624cb8e9a88e964f11c22219c52e53e74322e80f429673a02e72bc3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/es-AR/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/es-AR/firefox-161.0.1.tar.xz";
       locale = "es-AR";
       arch = "linux-aarch64";
-      sha256 = "d830a4722b0986ba2c953b5b73bd9d7c42ded8f05ce355b60d84271301c149c9";
+      sha256 = "0ae8a16c727fb437fefbcb8763a0c0caa247a6bf4f858cdfac7214efaa7c04a3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/es-CL/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/es-CL/firefox-161.0.1.tar.xz";
       locale = "es-CL";
       arch = "linux-aarch64";
-      sha256 = "9ab6d21efb5ff35a1e2fea05168b2c11775d2c9ec5bcd5bef4e064fbf1d2db15";
+      sha256 = "0f6de016d9c6e7b761c6713d26b5bd73297a9638cb414398c7379c1d38d25bc7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/es-ES/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/es-ES/firefox-161.0.1.tar.xz";
       locale = "es-ES";
       arch = "linux-aarch64";
-      sha256 = "9aa87c16c35d21246e89f31c285758004de31ba1202917769d8777e349ff1c97";
+      sha256 = "319a201b95a18e0a5cbcf5a06493b6644343afc8ef94b9b3c97a0b78f0c811ac";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/es-MX/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/es-MX/firefox-161.0.1.tar.xz";
       locale = "es-MX";
       arch = "linux-aarch64";
-      sha256 = "2dde303d5d00ecfb146fcbe5544be25a44017d0b4bd0d565d573c0d6e150c1ca";
+      sha256 = "fffd37d6f383db1419e83885f7587fb5e42b475ab31299523c0e4a62d269c775";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/et/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/et/firefox-161.0.1.tar.xz";
       locale = "et";
       arch = "linux-aarch64";
-      sha256 = "c8e9d0794c72d6474a5a8808e4d338c50d2806837c85e5435c61e5670e48bc0b";
+      sha256 = "a4bc94242217fba38c6c68d4e0a1a8c19d07e3d8f50a6ed5ae40f3172e106063";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/eu/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/eu/firefox-161.0.1.tar.xz";
       locale = "eu";
       arch = "linux-aarch64";
-      sha256 = "67c45f90fb22a403533130443508b82ad6d5921cc3a37840c76aadb0128fcd82";
+      sha256 = "b961d9ece2506924b6e485e20bd697e6ee93dd80d8e830ac6fbd0161b5e3ddae";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/fa/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/fa/firefox-161.0.1.tar.xz";
       locale = "fa";
       arch = "linux-aarch64";
-      sha256 = "6b04fca1b9d355582bd248ceb60684c97736cf9efd54d285fcfef79a9cab0d0b";
+      sha256 = "e5bb2352c5cee076fa121099a840b918e3b40f86ee40315b9b16bb65df1dcdd7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ff/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ff/firefox-161.0.1.tar.xz";
       locale = "ff";
       arch = "linux-aarch64";
-      sha256 = "cd47ff169b1ff15cbc138a9e3c286000cafe7c681fd3ae5311f0f4b2d8e1f967";
+      sha256 = "998ab823686738b0e0183d1e1c2a0e824222bef6b0d3594add3b4ee4050a01af";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/fi/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/fi/firefox-161.0.1.tar.xz";
       locale = "fi";
       arch = "linux-aarch64";
-      sha256 = "8b555e3eebf534aa535f8225d8f2d1564eef895e6385b5d70d717bfce62b90d6";
+      sha256 = "7a5553578f0ffd7952813a7a2d8a4da46b7eedced055e7e88cad13c4a9776b77";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/fr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/fr/firefox-161.0.1.tar.xz";
       locale = "fr";
       arch = "linux-aarch64";
-      sha256 = "ab95c1e4bf61821e7e620002b31fdae537a374b9cc36267b2f02a44555db9f96";
+      sha256 = "1c0ed853666321a7ef27e269f2d327ac62f62d1a0c42b094a092642b93ec8043";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/fur/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/fur/firefox-161.0.1.tar.xz";
       locale = "fur";
       arch = "linux-aarch64";
-      sha256 = "be76bba530bb379309bf57751c6a4350bc2dbdaf0ab87134bdd3cd60c97e0376";
+      sha256 = "698ae3d20bddf1be289f61a23a8b2c54c76e7a92e1a8483147f20de3deb175bc";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/fy-NL/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/fy-NL/firefox-161.0.1.tar.xz";
       locale = "fy-NL";
       arch = "linux-aarch64";
-      sha256 = "ab10f3f72ebc55b25a8abdd603b91c457584ecf482033c76c5c422c1a3d1968f";
+      sha256 = "6d46f3c23443d347eba921e5c45a3e96a77ae30a8d9948210179304db29421da";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ga-IE/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ga-IE/firefox-161.0.1.tar.xz";
       locale = "ga-IE";
       arch = "linux-aarch64";
-      sha256 = "bba5baf3e03b0ed8886afb63da27f2f01989095447778ed4a860a48ce5aec14d";
+      sha256 = "87b2f8157f89da005a3c7b2b366671c425553c5fb80821b02460bdb8685078dc";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/gd/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/gd/firefox-161.0.1.tar.xz";
       locale = "gd";
       arch = "linux-aarch64";
-      sha256 = "79d1fe58c370d0d7ae6983d83803745da225ff1d7a0583888466d5cbf06b3a3c";
+      sha256 = "3e8f9f7ef45840b6ea8ab937d4667c0c6f7e1102d876513f5190a01092dc40a4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/gl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/gl/firefox-161.0.1.tar.xz";
       locale = "gl";
       arch = "linux-aarch64";
-      sha256 = "041749dcf63c2cd1afbbc265d78697a1aa8ae45786f8419ea408d7356a963e05";
+      sha256 = "0f817c687ba158e058256877ebe5922aea29c9ed48899b4dced0bc96e2759e36";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/gn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/gn/firefox-161.0.1.tar.xz";
       locale = "gn";
       arch = "linux-aarch64";
-      sha256 = "de48c90d121d0ae38c52dde4c9b7d54a114cd69bfa9db80fb7082b30098052fc";
+      sha256 = "fc9905ce8a8b7133f4d71aa0e2bbd751be29f642af164b00d6a22e4f0ff85353";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/gu-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/gu-IN/firefox-161.0.1.tar.xz";
       locale = "gu-IN";
       arch = "linux-aarch64";
-      sha256 = "fda4768678141b203fb4ebd3bc4128539cd50d6473cac12777665bcb55bc15a5";
+      sha256 = "5e80762a57de876a09434353266954fcacc10152aa4d8be469cb909ab70ec427";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/he/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/he/firefox-161.0.1.tar.xz";
       locale = "he";
       arch = "linux-aarch64";
-      sha256 = "ae8fcd2b0a07bdb3de4361baf8ce50f55ce925f9e246979866fedee8afdd364a";
+      sha256 = "ebf314ae16d453ba500506ebb98ae937727d0bf793744b95e36b05395865ae0a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/hi-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/hi-IN/firefox-161.0.1.tar.xz";
       locale = "hi-IN";
       arch = "linux-aarch64";
-      sha256 = "6b51203df8bd71445c702de391d6401eb521b0e794d975b05a648d9cd43b5e0d";
+      sha256 = "13fb9e3a1a96fb23bf0b82492b747cdf78e414e7c9faa98328514357cab7d5c1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/hr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/hr/firefox-161.0.1.tar.xz";
       locale = "hr";
       arch = "linux-aarch64";
-      sha256 = "56489ad6b6ea9a249e35160f997bff8b6fda058207c5b1b5e57e13c0e1270406";
+      sha256 = "db082de591753b228360b5e89064eb52941cda06ae28223cf672a9e5ae0a4599";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/hsb/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/hsb/firefox-161.0.1.tar.xz";
       locale = "hsb";
       arch = "linux-aarch64";
-      sha256 = "614f7628d1e7d35dd97551882d932d22b812fee383e34428d396c132768a852f";
+      sha256 = "1108ac3f16b9f9be56cafd221226ee93dd560e53636a55ed08fb73baa087a212";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/hu/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/hu/firefox-161.0.1.tar.xz";
       locale = "hu";
       arch = "linux-aarch64";
-      sha256 = "34a2ae5968f5299ae4c31bf0c32a4a5bb59fb9fd77a4147a763c960ae44fb742";
+      sha256 = "be075819e68a1e78e5730e0f986fa40d396a9f5bbf7ca5ad95082c7492e8b5d5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/hy-AM/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/hy-AM/firefox-161.0.1.tar.xz";
       locale = "hy-AM";
       arch = "linux-aarch64";
-      sha256 = "3af7a2cf7660b7eaee9607b8f50f59d287ad62ade8a4f9c245d1a89cef368d27";
+      sha256 = "b1b6002cbc1118d10e4c0f3e2fb9ded7c2daf4b138e80e243628ae940f9abaa8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ia/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ia/firefox-161.0.1.tar.xz";
       locale = "ia";
       arch = "linux-aarch64";
-      sha256 = "8d8c60ce4ba8478963269ed68c94f441cfab6fb776e945b29635d45569a2f692";
+      sha256 = "4d9b871bda073fd3a6575579121940d8fa60ea39a4ab2266f9978e368eb07e17";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/id/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/id/firefox-161.0.1.tar.xz";
       locale = "id";
       arch = "linux-aarch64";
-      sha256 = "ce3f2bd2ea7f2e3986a49fe751d248adda1eaaac5c6b5ed23d140ae54cfff155";
+      sha256 = "27ad1a513426beb6f4cb8312bbecb757fc5b1819df81118183838e82683c1911";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/is/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/is/firefox-161.0.1.tar.xz";
       locale = "is";
       arch = "linux-aarch64";
-      sha256 = "141b1af102575b44425466616aaee62b4affce88e77d8ab27816376f22fda918";
+      sha256 = "768da1bae31386ef8f4f22aeac9bcb7f6888fd160036f50e5025fcaaf3b745aa";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/it/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/it/firefox-161.0.1.tar.xz";
       locale = "it";
       arch = "linux-aarch64";
-      sha256 = "75ca3452b55e280b9bbb71732ab4f847dad5d3ed6db55dbfcb4dc6a8334d5f4e";
+      sha256 = "2f805da96be6fef55daf2719da862bc202bd911347e7da8679100b81ff037a57";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ja/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ja/firefox-161.0.1.tar.xz";
       locale = "ja";
       arch = "linux-aarch64";
-      sha256 = "d810cfcd357ea7522b47b72377b3a97045185537317079d80a36ba3cf9e1c9da";
+      sha256 = "782a610f5f0881fa65f05627db8795c3b7be82514ee8de666b8e09d5539b2b85";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ka/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ka/firefox-161.0.1.tar.xz";
       locale = "ka";
       arch = "linux-aarch64";
-      sha256 = "6f27a4097a478cf7dde2d22ba50757e247eba92e36b4104f146dccec9e19ab44";
+      sha256 = "6bf6c994fb1170a70483a6cc0949cbb0b5d94e0a8837be68efaa13ecdf6b50e3";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/kab/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/kab/firefox-161.0.1.tar.xz";
       locale = "kab";
       arch = "linux-aarch64";
-      sha256 = "f01d62afbc0cb36e12fd5c57cd8138b9e153942c0180c3574eac62c67bd41d85";
+      sha256 = "5d0edf4ea37f6fac8ead8ea3076487776a4b14731b1bcc06e15983101746c4d7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/kk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/kk/firefox-161.0.1.tar.xz";
       locale = "kk";
       arch = "linux-aarch64";
-      sha256 = "602b8e0e37e335e24ae42c30a49611789971fac1b1fe859824b29ffaeb004d64";
+      sha256 = "f2d5288d69efcec9d673976746891ef35493d145ed4f91612b2bd6f2605cbac9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/km/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/km/firefox-161.0.1.tar.xz";
       locale = "km";
       arch = "linux-aarch64";
-      sha256 = "58f2191dba9770fb7d687bb08edbdc4f68eb386ca57a4d82daeda755f3b0f945";
+      sha256 = "5f82b8eb081529678baba0c8a13f92e7422c3b9395511fab18fd3c7845482a1e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/kn/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/kn/firefox-161.0.1.tar.xz";
       locale = "kn";
       arch = "linux-aarch64";
-      sha256 = "08d1ad9075b198ba504d0b34e98bc24d48101a401e9f9fda8faff39a9e9ca97b";
+      sha256 = "e1477ac90581fd8971f3f7d655312d792c3682020dbc4626f330d4ea9385354f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ko/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ko/firefox-161.0.1.tar.xz";
       locale = "ko";
       arch = "linux-aarch64";
-      sha256 = "37b4fb3be57476a3bb4373e72c26092482597ba2afc6ed7bf69046434eff467f";
+      sha256 = "6ba743027110bf4ff016d2ccbb68724620301864b818627b4d13dbc880b3e0f4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/lij/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/lij/firefox-161.0.1.tar.xz";
       locale = "lij";
       arch = "linux-aarch64";
-      sha256 = "e6a36f53f95144e699a8a9f3dc737506029dbbae98897e59f4befb594b62124e";
+      sha256 = "d156316e92403d4badfd509dc664e6bdff54c38633c64a6a1f61af26f61ac600";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/lt/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/lt/firefox-161.0.1.tar.xz";
       locale = "lt";
       arch = "linux-aarch64";
-      sha256 = "f4237fbe6c8398033895f85042448da3bc54d974cabd8ab9dd9be0a8a60275bc";
+      sha256 = "d0f1cf2c0aa077578d613c912f841001d57bc851e2c3d129b97172c6afaf4389";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/lv/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/lv/firefox-161.0.1.tar.xz";
       locale = "lv";
       arch = "linux-aarch64";
-      sha256 = "55073915e3e9de894ed92a1622a3b88c41b062222c2512ab58f5f9d9e5bc951b";
+      sha256 = "bf682617e14d699d5647d61ce7915a97ad336a822c7d1c57e2decd057d85d248";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/mk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/mk/firefox-161.0.1.tar.xz";
       locale = "mk";
       arch = "linux-aarch64";
-      sha256 = "fed592ee8169601a0284eda580b4af8902bc7061251cecaaa43e9d9485234207";
+      sha256 = "7c9ec2644b8b43c2950e0d5151f638a05430cc86c41bf815153e6f15c75ee759";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/mr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/mr/firefox-161.0.1.tar.xz";
       locale = "mr";
       arch = "linux-aarch64";
-      sha256 = "d606eb71050ef1fc600aa9ae2503c98306d2ec272cada39c3a5fee5b57ad02a2";
+      sha256 = "19f081714d7065ec1b1f4d0eaab4cf88693445a9b5c59794e8ea61f3acd6c6be";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ms/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ms/firefox-161.0.1.tar.xz";
       locale = "ms";
       arch = "linux-aarch64";
-      sha256 = "ffd0044c2a7437ea7844b12adb6dab6d80985ba8c9c1ddf1bd3255a8be698e87";
+      sha256 = "5f69dd53e573debf33d070b956eeed6201f1e74c7a3020c7536a3fe1935f674f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/my/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/my/firefox-161.0.1.tar.xz";
       locale = "my";
       arch = "linux-aarch64";
-      sha256 = "7f6b82aa110f29dbf773779caee5ec1598e97499530d16dce6e08e449d32c2b8";
+      sha256 = "615f2ddd837d20ae09c52effec01a05a968bdf5a2ae953cb25f153dff0cf611a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/nb-NO/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/nb-NO/firefox-161.0.1.tar.xz";
       locale = "nb-NO";
       arch = "linux-aarch64";
-      sha256 = "a16d4f4fa432a6a51f6a070caa0c46b5fb3eb15e9b51a6d81d80de4ee4f7bd96";
+      sha256 = "8d98b8c0e9f63629dc7fbb01b177a74059b081ab805bca14a6f97e6d9811400d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ne-NP/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ne-NP/firefox-161.0.1.tar.xz";
       locale = "ne-NP";
       arch = "linux-aarch64";
-      sha256 = "3b70e1e1c0debcbdb63e2bffbd7372472909d5c5939997e0c13d18be4f5bdf52";
+      sha256 = "be7e696f371dfa60070faab39ac334ad33271bb5b493547ec284a0eb1e51359e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/nl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/nl/firefox-161.0.1.tar.xz";
       locale = "nl";
       arch = "linux-aarch64";
-      sha256 = "d96bb48a8fa01af5c0cbf4e8af6e32d9244abc9f08a99d70f8889fb870ef1e7a";
+      sha256 = "3c2c57efc87012b8765215dab2fd63ee322546b6e0bd0c2c628fb1e3dd6f7174";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/nn-NO/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/nn-NO/firefox-161.0.1.tar.xz";
       locale = "nn-NO";
       arch = "linux-aarch64";
-      sha256 = "ac45020ec88a869c6b7fcebb3d8ac002240c6b21f85cb14b6c911dfa66ba41f9";
+      sha256 = "f8e06bd5e0120af40f77778f1e6b7cdeb8dee7383ff9e7d4f2b7c001937f402b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/oc/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/oc/firefox-161.0.1.tar.xz";
       locale = "oc";
       arch = "linux-aarch64";
-      sha256 = "95d110f665278672d1ee2e3d810875f0791b1e2e5b44ea0608fa1399e5862673";
+      sha256 = "a76c8b22658c8cd961f2f1e4b5dd7a564be8fb286dd43658ac4e6a114bd9d4f5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/pa-IN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/pa-IN/firefox-161.0.1.tar.xz";
       locale = "pa-IN";
       arch = "linux-aarch64";
-      sha256 = "6b0c76b5793bb0763201b07fcf1b63a6139d646671540ad85b53772acf79de08";
+      sha256 = "f15183c4a2e7d3d5bf46b1c96bd1f4f0ad04b97a3d94798ddda84d3c19ee438b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/pl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/pl/firefox-161.0.1.tar.xz";
       locale = "pl";
       arch = "linux-aarch64";
-      sha256 = "70c3cebdbe6499e0c4cdd9c17baf971e8868297aeefca6070370b41e1903eb9b";
+      sha256 = "ac6184a519a758151110a5bbaef4300e97f8ba8b9f445f1500e21d28aabaf7d9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/pt-BR/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/pt-BR/firefox-161.0.1.tar.xz";
       locale = "pt-BR";
       arch = "linux-aarch64";
-      sha256 = "0c8a7c2d86ceed12520be16d180b86500dc07749c83bd71912e75747bdfed37c";
+      sha256 = "e3d3ce7f2e9288e1587f92238dbc04a5a392a604735126036c8dcaf8c8e42743";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/pt-PT/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/pt-PT/firefox-161.0.1.tar.xz";
       locale = "pt-PT";
       arch = "linux-aarch64";
-      sha256 = "e37f5faad8cedf35308fa39cb1df676e0d7e40b5c3ac2227cb75ac7b33a50c12";
+      sha256 = "d66027ce843b5417ec384e4c7cc2ac229729fef45ef363b7297210e106af13ef";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/rm/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/rm/firefox-161.0.1.tar.xz";
       locale = "rm";
       arch = "linux-aarch64";
-      sha256 = "9e9110f3e8b86a33016042b028a7a68f7489a6dee94e20e0ef15df77bbda5f33";
+      sha256 = "12980e43e0bd0593d9adb5634511f1cea5fa5e2ef3df7b0ef0ab05944452328c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ro/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ro/firefox-161.0.1.tar.xz";
       locale = "ro";
       arch = "linux-aarch64";
-      sha256 = "2bcafb61ecdc15a08634e5f46db8e5c9102e27a8909dc0dbb3f972528b5b2bfe";
+      sha256 = "492c67ad06ace5e74353b950b8eccde363c14813ad0206eb22d6433e00c6b61d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ru/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ru/firefox-161.0.1.tar.xz";
       locale = "ru";
       arch = "linux-aarch64";
-      sha256 = "902147db4e3961877cf37ac36b9712b692e087864f9af6ed2aeace1f75d555f0";
+      sha256 = "a89caed8642747d8673deba156f6c53bff6dfa77c103549927172e12b5f79e69";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sat/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sat/firefox-161.0.1.tar.xz";
       locale = "sat";
       arch = "linux-aarch64";
-      sha256 = "12ee23df157fcc8d4ece7c4708effb54612f30e564df26ab88e4171404b1e4e3";
+      sha256 = "2dce80a919fa6d889fa9680bb3894359e254c1e2e61e6789dbb93f3c795f86df";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sc/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sc/firefox-161.0.1.tar.xz";
       locale = "sc";
       arch = "linux-aarch64";
-      sha256 = "2146b1fb861134cf8565e7576ca04bc5c4de134bc06a5afcb1543bfc3b5eec0a";
+      sha256 = "6653fdfd2563635460ac3dac4517b151d3f6fe8b27e32c55065c31d4077d22d0";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sco/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sco/firefox-161.0.1.tar.xz";
       locale = "sco";
       arch = "linux-aarch64";
-      sha256 = "a61824d789f0e541122df609efc079a3a76115c488ed3f19d5d43df6d69cbd47";
+      sha256 = "b5d1c73ad24ca2af818f0fa5303d8ae06271f638d7f660f5b11678f42878ab83";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/si/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/si/firefox-161.0.1.tar.xz";
       locale = "si";
       arch = "linux-aarch64";
-      sha256 = "80896c10e9ec9dfbf6cd64432a1e47427cabdfe8b3ef837b818c0cdbd196d019";
+      sha256 = "d0dc406173bad16f339a3228ef7135d15db17baf8130c145f6cb76eac7284c18";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sk/firefox-161.0.1.tar.xz";
       locale = "sk";
       arch = "linux-aarch64";
-      sha256 = "0e516d69b9349eda310fb82681048161c3c2e93bd2663f35c6512cc05b2f1bec";
+      sha256 = "a8644af8e915c3d5dc08bdb0e438e03100a29f3ee1f5e9f034a0ef2c35d1f5dc";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/skr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/skr/firefox-161.0.1.tar.xz";
       locale = "skr";
       arch = "linux-aarch64";
-      sha256 = "620a1fc5977b47e3b031841a000a8ac444307622a471cf02a11a202f19bf3818";
+      sha256 = "df01f7ef949cae5b523ebf8c51c5bbc51c2a3495bcf908cc261ee6c6ed18f4cc";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sl/firefox-161.0.1.tar.xz";
       locale = "sl";
       arch = "linux-aarch64";
-      sha256 = "983b29252ab311abb540e8137588b4afcc188d7b75004a45af0dea48ca633409";
+      sha256 = "010d347145e6a98c33a7af8e96faa495981d175efe7136b793d38e384fff3517";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/son/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/son/firefox-161.0.1.tar.xz";
       locale = "son";
       arch = "linux-aarch64";
-      sha256 = "5aee03d62cc08ddddc1489a2c1a5c7f44eb4a46557dfc03271da1586271493fd";
+      sha256 = "0f5418d53e830e1d5468705808b1710213cb35f891b2d16295eddab8a2a98e7e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sq/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sq/firefox-161.0.1.tar.xz";
       locale = "sq";
       arch = "linux-aarch64";
-      sha256 = "d5683c217c723fa2ac357ebcebb8749013ebc4f20dc6bffe4e4d318b0cd017ec";
+      sha256 = "7f608a4bd46709fad83684e77d275549819d1fd4912b575b04f376eda6b774f4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sr/firefox-161.0.1.tar.xz";
       locale = "sr";
       arch = "linux-aarch64";
-      sha256 = "07d8bcb4a808661cd0055c1645bf177e90bbe438bab390a749d833516fe4b820";
+      sha256 = "faac85801b063947644e7e2303b8a1626c50d7a57b1eb10c03fbb080764eb55f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/sv-SE/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/sv-SE/firefox-161.0.1.tar.xz";
       locale = "sv-SE";
       arch = "linux-aarch64";
-      sha256 = "6589559cff151c176b67f0e4eddc5e9d2fb900cdfe2aae250a605df93d76872a";
+      sha256 = "6bbeb8a46f5c01bfbbf80159dd70f58bbb0eb89b90ebc75ea443fe79165a2480";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/szl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/szl/firefox-161.0.1.tar.xz";
       locale = "szl";
       arch = "linux-aarch64";
-      sha256 = "f19ed487b5d7f3265130d4e57745eb085ed2ec2a678ed9ea43736aa9e1596942";
+      sha256 = "a55dcebc8aea1c29fb3b3c8d47d23cd74ba1de2edc1c56620c8dd8ebe99a6f8c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ta/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ta/firefox-161.0.1.tar.xz";
       locale = "ta";
       arch = "linux-aarch64";
-      sha256 = "a752a40e4c99fd37f2874d64752981074a7e77c7bf468831ad6bfd9387a93536";
+      sha256 = "bb232f346ae6b01230aa527ea0959f8a4b6a8a26850967babac39350d859fe7a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/te/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/te/firefox-161.0.1.tar.xz";
       locale = "te";
       arch = "linux-aarch64";
-      sha256 = "c7055eda1a81bf0cfd35bf12625d09c8933c2300fa4c6a8febf979ab832f1ac2";
+      sha256 = "3efb62073191bcf0988733d25728c77883a1cdf24584b584db9db585b2ab90fb";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/tg/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/tg/firefox-161.0.1.tar.xz";
       locale = "tg";
       arch = "linux-aarch64";
-      sha256 = "a972030563497c533737d529c0b87e48dd5577f3c3ab94acf9dd167502c07cbc";
+      sha256 = "dba3b5a6e95c52c5c80c2887eb8525efa348f1b4ae42dbc2079033f172ce1c9e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/th/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/th/firefox-161.0.1.tar.xz";
       locale = "th";
       arch = "linux-aarch64";
-      sha256 = "4c094a957ad1899f8daca6e30d6d62d6ac03ed68342e440bc4a2cacea1f0f1a1";
+      sha256 = "d7be9c00fc4cbe5055c1dc04fcc77220fed43d706b8832f2d84b33847ec1ee45";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/tl/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/tl/firefox-161.0.1.tar.xz";
       locale = "tl";
       arch = "linux-aarch64";
-      sha256 = "e198f6b760481a5d82527a1a778c59404a316f80c5a49c6afe3ee9d9fc272c06";
+      sha256 = "3f9ff53ebe828c5d45ed389ac0555593c6d6267e06aed55d58ac9928945bc44b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/tr/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/tr/firefox-161.0.1.tar.xz";
       locale = "tr";
       arch = "linux-aarch64";
-      sha256 = "f966f210dab1b36d04f7fa797424c0a5b41418dc27a5535267c09d2284de8e7c";
+      sha256 = "b2c3ce1adb2b852202541473af690b076f5770f0a9af680bbde225cc92700455";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/trs/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/trs/firefox-161.0.1.tar.xz";
       locale = "trs";
       arch = "linux-aarch64";
-      sha256 = "c9693d417f39042b233e110c4fa3cbb53007040301ec80fc2a5cecbb8c906b0f";
+      sha256 = "5e243883dc75b35224c5bab9d9162005115cc81d8bfcaa19248b2fe2f3679eff";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/uk/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/uk/firefox-161.0.1.tar.xz";
       locale = "uk";
       arch = "linux-aarch64";
-      sha256 = "f52e4c2c163f0fcd83ee72cdf5942180de47328a69545f3364d3783e637597bf";
+      sha256 = "890afec90acc415c68e6de8e8b8d7419f16a8c14df9afc7723ecbf0e3c0d5c1e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/ur/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/ur/firefox-161.0.1.tar.xz";
       locale = "ur";
       arch = "linux-aarch64";
-      sha256 = "06d6e23f31c91683a8275a1a89a6a8b4d3ae3e59dbe874fa4671c1bb2b14f119";
+      sha256 = "36a219e3dd3796ec1e58d23451b721e33e2f697cec5385d33bdac5aaa12f583d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/uz/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/uz/firefox-161.0.1.tar.xz";
       locale = "uz";
       arch = "linux-aarch64";
-      sha256 = "e5c32bf8f72a62da3b9a69c671c71dc3bab5144cae61bbd1ded5e304242c3265";
+      sha256 = "eb5884c8dbbb121689ea677cf22a0c2928836672cfdc6e61b44b7547e8aa94e2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/vi/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/vi/firefox-161.0.1.tar.xz";
       locale = "vi";
       arch = "linux-aarch64";
-      sha256 = "f33363b735e719bd11a9d87244471069900ca1280f475261478ad8d6bba184ba";
+      sha256 = "8399e8cba1233299433259f7f866a14f6a87656328db4dc47ee85613b099072e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/xh/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/xh/firefox-161.0.1.tar.xz";
       locale = "xh";
       arch = "linux-aarch64";
-      sha256 = "53e75d7b406f37c8f0a81251cfc4fb014aed337de1ec5b272817a0e4200772ae";
+      sha256 = "dec05c72e07cfcaa48a4d8bfe9b2145c05143fe7705cdf4442c6216d5019d6d4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/zh-CN/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/zh-CN/firefox-161.0.1.tar.xz";
       locale = "zh-CN";
       arch = "linux-aarch64";
-      sha256 = "2de65080ce789a7681cbc2c7a40efcadb8fa72cd366a706dda72f414707d1b01";
+      sha256 = "0c9bf23468c6f328a82fa42130593818077ff8e5cae370fa91087c72f010c120";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/linux-aarch64/zh-TW/firefox-156.0.1.tar.xz";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/linux-aarch64/zh-TW/firefox-161.0.1.tar.xz";
       locale = "zh-TW";
       arch = "linux-aarch64";
-      sha256 = "90fe92d640541ba271238135a1e68a0abb91e4be154860ad82d4f22270b30c4f";
+      sha256 = "5fb1f24e29e66b97a0dc4e452b6769fed710587e421e064d5c3a6826cd7158d1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ach/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ach/Firefox%20161.0.1.dmg";
       locale = "ach";
       arch = "mac";
-      sha256 = "30c9f1348828c0780d49f1f0e25be765f2420e2a8963e567f993398c00cf0af6";
+      sha256 = "ddc4c53a9204d1de3d9ed839833f03620cdb9c10dd11b19f393e4f26aea1d531";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/af/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/af/Firefox%20161.0.1.dmg";
       locale = "af";
       arch = "mac";
-      sha256 = "9eda388b39d5370ce34338e8ae60ae16f815e5e1b67b980d2dbb5af66ba6c214";
+      sha256 = "009ce078190e6e9445e92b36bb1ee5a78ad068ef2078065ea84fb7ab2ff0448f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/an/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/an/Firefox%20161.0.1.dmg";
       locale = "an";
       arch = "mac";
-      sha256 = "7936ec394517a436e9637a0c15b0e4fef4a8d316ca9ed0c38f760fe46322d10e";
+      sha256 = "2b7167e17f65c6d740dfeded68462be5436461f78f4b4c0bf998ae414fb646fb";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ar/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ar/Firefox%20161.0.1.dmg";
       locale = "ar";
       arch = "mac";
-      sha256 = "e199d3189d3caf944a50e953562691d5507e76ed99000ffa641d2a121b23cd20";
+      sha256 = "8cede2133b057d89b7e56e63f2ecd6b3a13a769e3abf7ba8b8166e5be5eefa84";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ast/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ast/Firefox%20161.0.1.dmg";
       locale = "ast";
       arch = "mac";
-      sha256 = "a7665418c070341204e6e4a7f1d05fc8aefdcb381c891776b62f936febe7ca82";
+      sha256 = "6df0bc4a3b813486088d923e54506ba55911628c2cb603b879f39552563d9c94";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/az/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/az/Firefox%20161.0.1.dmg";
       locale = "az";
       arch = "mac";
-      sha256 = "6ce9d1bd2745de50708e32431f19f80f264684f79995dba52140ccc9b62c6758";
+      sha256 = "8c8d1641f7e79bdd7a8585799f11462bdc921a222700ddc0492d33feed61c441";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/be/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/be/Firefox%20161.0.1.dmg";
       locale = "be";
       arch = "mac";
-      sha256 = "37c80f5b285c21ad603f1f79a5c811283305cf559a8bbe474019e97de9cc3e96";
+      sha256 = "ed39626722f8363a7be59ba0bbb60b2ff513524c350c75c941024d9c84370231";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/bg/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/bg/Firefox%20161.0.1.dmg";
       locale = "bg";
       arch = "mac";
-      sha256 = "af6365e3585b93d90eda49bf8805834c1f1676368945d9b8d50bd80594642796";
+      sha256 = "8595b4627f69b62398e5cd9b9c17ed2fd6f2705bad1dd79fd2c02eb6f8489783";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/bn/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/bn/Firefox%20161.0.1.dmg";
       locale = "bn";
       arch = "mac";
-      sha256 = "c29bdb758c73f127102cb2f51c27a9a7af96fdb05df8e5b0a572652499a4dc1f";
+      sha256 = "8c049e9aa86e80d4a3745092870561330e26db559f3fb95184fc6c55d9dd8bce";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/br/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/br/Firefox%20161.0.1.dmg";
       locale = "br";
       arch = "mac";
-      sha256 = "2068ee1f277ce3af5ec951b87a52a244f3444ca2035ec87cc017e068f18205f8";
+      sha256 = "65f97d936ea90de9d450cee80c5cbc7eca67d0954539f75c4da8d624c28c4129";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/bs/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/bs/Firefox%20161.0.1.dmg";
       locale = "bs";
       arch = "mac";
-      sha256 = "2682619d61202a5e4d2f5fe1d0284ebfcde64401acbe64451b3a0178bccb4c10";
+      sha256 = "2c7cd3ae48040c465f019ae715b3e293ac32632c939c11d376e78e7effe9532b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ca-valencia/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ca-valencia/Firefox%20161.0.1.dmg";
       locale = "ca-valencia";
       arch = "mac";
-      sha256 = "ca597206f941c0bff3bbd6f7b314f139eb9d862de3c96fc7c524afe9bdedaeb3";
+      sha256 = "65817caa3d2840d4962d47224304a96b375ced01715fbf5474f7e3d76e1971a2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ca/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ca/Firefox%20161.0.1.dmg";
       locale = "ca";
       arch = "mac";
-      sha256 = "74ff817df1c11077f252801b49cdcbf99de6bf03b1bcb8f00369d04f090cff40";
+      sha256 = "09749598c9e34b098be6cab902d6efbd6a82c336b73ce38ff0d8f00cfa8dab5b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/cak/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/cak/Firefox%20161.0.1.dmg";
       locale = "cak";
       arch = "mac";
-      sha256 = "b29de3067e5a38e50af71326a09ae4741bddbc3af29498232b76387aab53e38e";
+      sha256 = "7d602ea15d580ce2f4a02cbca82c4e3b5e3b1da5796ab888b65974ace48e9e70";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/cs/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/cs/Firefox%20161.0.1.dmg";
       locale = "cs";
       arch = "mac";
-      sha256 = "9b56c10056e44309d244f81fe82bc664a9cf7242fa547e91ed14baeb4136270e";
+      sha256 = "073e68a94dce8483171cd9cda3a65d7f371d9c787eb66dcb02f2abe48ea611aa";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/cy/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/cy/Firefox%20161.0.1.dmg";
       locale = "cy";
       arch = "mac";
-      sha256 = "b3dbd314967fddb5f0969cd8da58cce4f7dd9c6e63c6f3761da9dff0a31449e5";
+      sha256 = "9081213fddac7a72735ff0617f5e986b79be467a6f67c94784caa9e3c72e31bd";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/da/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/da/Firefox%20161.0.1.dmg";
       locale = "da";
       arch = "mac";
-      sha256 = "d6caca7b13577400395a61de72a27ae90316990378316dcb9ddf1029d7f65bea";
+      sha256 = "b8479e0d9cd5a5c6204582ca353cf930af17798fc5c932f9dafcdf851a560387";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/de/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/de/Firefox%20161.0.1.dmg";
       locale = "de";
       arch = "mac";
-      sha256 = "f8d09920bf649c8e8daaf87290ff885204bda01fdc2aa77c612a34e7dd9ac157";
+      sha256 = "a90f15cc691fbb84cefcdfb576b59a7bf564b6e2efe759c22e20c2491b47a98a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/dsb/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/dsb/Firefox%20161.0.1.dmg";
       locale = "dsb";
       arch = "mac";
-      sha256 = "616a34fa67d917b8116254a36cfb018d46fff591d8e9d8f1a9352c4686290500";
+      sha256 = "20c42fe7ea505345effcfab9be0b851c34e18480c62acff7499c7112a7502eaf";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/el/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/el/Firefox%20161.0.1.dmg";
       locale = "el";
       arch = "mac";
-      sha256 = "24c6edce8c95848c0663abb573117b2fc40ef6416f1968176221843751d70f78";
+      sha256 = "dc694fe22d4b1ae42005501425df7c9727c6469e0675958f3e2e8b41973acb4a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/en-CA/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/en-CA/Firefox%20161.0.1.dmg";
       locale = "en-CA";
       arch = "mac";
-      sha256 = "8924d294cdf95a08071817553d53c60ebdc4352102303a331b89fd66f73c5e8b";
+      sha256 = "d66243b7b248e488d5bd18734a88ae2b93bd54977bd47b5f2068e4059254a761";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/en-GB/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/en-GB/Firefox%20161.0.1.dmg";
       locale = "en-GB";
       arch = "mac";
-      sha256 = "2c783abdc4be4a154444b256cb68980dcb951265a0c3c8324eb10fad11195794";
+      sha256 = "5067eac5744a74a1b8fb47b7a1e967fd6ed040e17754c105c1746bd3b4233cff";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/en-US/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg";
       locale = "en-US";
       arch = "mac";
-      sha256 = "7eda94829670b892524eddfee575d16fe74b9329d3d0795367cce035207d34a4";
+      sha256 = "ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/eo/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/eo/Firefox%20161.0.1.dmg";
       locale = "eo";
       arch = "mac";
-      sha256 = "568d5a2158d4492411bc37b28ec9542f9009e84d02c14553071eda8dafcddd44";
+      sha256 = "36afdd3d7058e8cbb50c05cf5fa229eb9af077a348d3c564c6e00665530d7752";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/es-AR/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/es-AR/Firefox%20161.0.1.dmg";
       locale = "es-AR";
       arch = "mac";
-      sha256 = "db2671ae49078e6ae632519fb2b714d91a55774c369d43ae7f2752a836376749";
+      sha256 = "c577052144b6219fdd3312c96d1d24cb371d404a11f33db564a6aaefffda566b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/es-CL/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/es-CL/Firefox%20161.0.1.dmg";
       locale = "es-CL";
       arch = "mac";
-      sha256 = "1c3af4a518bb44f629912bda8d375abd0690d2d37188adad17a56965e58fabeb";
+      sha256 = "cf38bc213c4194c009a6bcd550b6209c7409f0bd6f226713b4ecb884caed39dd";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/es-ES/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/es-ES/Firefox%20161.0.1.dmg";
       locale = "es-ES";
       arch = "mac";
-      sha256 = "a5d02a55ed0d20d08274b18089f09f114e2ee178e5e2901a5c36b67842024172";
+      sha256 = "9cf611fe877034013b699be4dd29536f1e4a2bc6431ad8b04e3c3301824522ad";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/es-MX/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/es-MX/Firefox%20161.0.1.dmg";
       locale = "es-MX";
       arch = "mac";
-      sha256 = "654301d2c0681853b1316f35f6ce6319a040697a890949a52f58eb9d3f0ca7a0";
+      sha256 = "c3dab463f00c1f836fbf22f97a99f3d79cea9ca37967f56c5463cb71520f2f37";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/et/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/et/Firefox%20161.0.1.dmg";
       locale = "et";
       arch = "mac";
-      sha256 = "2699ccf28c97903900b2ebc01edf9ae682cb4ef3245cdc17ad94e4e879cc68d0";
+      sha256 = "321f7cd274afa9a7ff83f93510ec5556a174866b6e5d2440bde5f8261b63dfc7";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/eu/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/eu/Firefox%20161.0.1.dmg";
       locale = "eu";
       arch = "mac";
-      sha256 = "0b4e5cf2b5439c9dccfffc73a0b21305a530607230058cd87437fd565664cb7a";
+      sha256 = "3d1e080f18d4253b8bb64ede81b13470faad9f34818a2172c627c38a19be02cd";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/fa/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/fa/Firefox%20161.0.1.dmg";
       locale = "fa";
       arch = "mac";
-      sha256 = "20e0270557e39c489e8d438478ec0012250b310fa542171199ed392a214b6fdb";
+      sha256 = "4420c87fc3d6c5986c4bbc101c7e3611ffd38edb584225a6b2d49825a8b6dea6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ff/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ff/Firefox%20161.0.1.dmg";
       locale = "ff";
       arch = "mac";
-      sha256 = "df21bcf870919c92149f8331589bea602417fe27eb496b1b5c1cc06fa35f6f06";
+      sha256 = "5cacc75f812fdc2dd1bfcbcb5e2bbd6ab6b1ba81b0c5169694ed67f44b6edd11";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/fi/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/fi/Firefox%20161.0.1.dmg";
       locale = "fi";
       arch = "mac";
-      sha256 = "864f4c500f1875bcb7cd470cad5f4cc7f8c6f4153708cab9b824eb5e146c8770";
+      sha256 = "e58f9491f6020241b59ef0eaba7a50b0741e1cfbabb73fd6c4eb51f1fcf4a8a9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/fr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/fr/Firefox%20161.0.1.dmg";
       locale = "fr";
       arch = "mac";
-      sha256 = "8b6fe27621176d5da207f0ba6850109523eeaad9eacbe75749a1b588ae0cddd1";
+      sha256 = "781cf39d9d892e236abca8303da2346dd2ff550428e10988dfdd196e64b7b5af";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/fur/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/fur/Firefox%20161.0.1.dmg";
       locale = "fur";
       arch = "mac";
-      sha256 = "14a95acb6426dde2ca5d8e639f302c54ec8f2bbac2b75e0fd2303e22695de180";
+      sha256 = "1ef734d16ad2a20a16ddfb81a0c897d09b16a1d153dd56b1c37749226f98faa1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/fy-NL/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/fy-NL/Firefox%20161.0.1.dmg";
       locale = "fy-NL";
       arch = "mac";
-      sha256 = "f86bfa1d438108252d3ebfa11ac8f1b7bf914717bb76d5d2df36280a0962129b";
+      sha256 = "1982819b7a99d2b0b8780245e2d2c3a7ba353e92d91fde2b04d8ffd3475fe85d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ga-IE/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ga-IE/Firefox%20161.0.1.dmg";
       locale = "ga-IE";
       arch = "mac";
-      sha256 = "4599152b2971d9760614332b087ee78d45a2e9ff5b9158bf09df1fc1a2d3de39";
+      sha256 = "2c2df12a101555546311bf8779c4bad2f390afa3ed5518ce5a512d96bdfc7f05";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/gd/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/gd/Firefox%20161.0.1.dmg";
       locale = "gd";
       arch = "mac";
-      sha256 = "474b34047e735d31ab7c04f6607186c37651006fed086bb13ddb8add46aabadb";
+      sha256 = "970be55e31d0b5450dd3df158aed91768742246b60fbaaa5f485fade9c254e01";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/gl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/gl/Firefox%20161.0.1.dmg";
       locale = "gl";
       arch = "mac";
-      sha256 = "3fd88ccc3a91113b9f9521820d43c6d1160ef9f845612115d84a22b7adecda99";
+      sha256 = "6e1309bf54ab01cee214f114392ba439f86e1958e1b70c6d918f1183e4723c37";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/gn/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/gn/Firefox%20161.0.1.dmg";
       locale = "gn";
       arch = "mac";
-      sha256 = "e5c76753863b98d6eafc119e1ec993981e082b5317b910e80bd2b98b53d3b5af";
+      sha256 = "ad9547bfd4a62e1b1a7a3389fe1fe69362fb228362b18491faad4d20f8e8f09e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/gu-IN/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/gu-IN/Firefox%20161.0.1.dmg";
       locale = "gu-IN";
       arch = "mac";
-      sha256 = "775c2fc6079f2c8c4fd39413fbc584fb0d7a43c71a0879d82b53d61d688f7216";
+      sha256 = "e10756e37809d56f5d11c8168baae1b7effd082756a88749676475130a5b758b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/he/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/he/Firefox%20161.0.1.dmg";
       locale = "he";
       arch = "mac";
-      sha256 = "501ebf7d1e9911a42a4cb626b2519cd653e2bccce460586603b11a00b81e0c50";
+      sha256 = "04236878028fcf6e955d4b19c64f06d7a8fcc296a9347e8b84ba50848b0473f4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/hi-IN/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/hi-IN/Firefox%20161.0.1.dmg";
       locale = "hi-IN";
       arch = "mac";
-      sha256 = "dc7e536947e7235f97b9e0edb9ff0fdfc8d32e9b10d06248e11736613137d620";
+      sha256 = "a711961a252afee63f471fa322a88d2c79790dd7626d1340f664c35dc0805f69";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/hr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/hr/Firefox%20161.0.1.dmg";
       locale = "hr";
       arch = "mac";
-      sha256 = "9ee315eefdde7c29626a974271d867b1c7ccdf91114eb8d774b964e91fd98176";
+      sha256 = "24d7081250c7dea9e5942860a82148a66b8c295f78c3ef04a83f528d16559f73";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/hsb/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/hsb/Firefox%20161.0.1.dmg";
       locale = "hsb";
       arch = "mac";
-      sha256 = "680b4bd4a7e9bfd75250cb752946e61d48fe16fbd702cd0c82f5981ecbf78c67";
+      sha256 = "004672d275b14d519aabdf230fae68a93cb404d087d9c41b3c5feb27ae936066";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/hu/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/hu/Firefox%20161.0.1.dmg";
       locale = "hu";
       arch = "mac";
-      sha256 = "6700303149e57d1bcec62dea418bdbd62d07e5a27618ac6b2554e5b238d6abd7";
+      sha256 = "f27812a4e4fa8b7fe5e38e3efcafdc98b7465a43cf8c64af6b4845bd3937ea5a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/hy-AM/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/hy-AM/Firefox%20161.0.1.dmg";
       locale = "hy-AM";
       arch = "mac";
-      sha256 = "2809756c0ad545fb001894f855b716ec3666b735c6951bda62af563487145cfa";
+      sha256 = "a6b8960e2fb2d5fcf8f2e538a99f2051374cc1ed8f70dec4a06db57324b14dab";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ia/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ia/Firefox%20161.0.1.dmg";
       locale = "ia";
       arch = "mac";
-      sha256 = "2830d15c9b13bf805dbcee880eef399886d6ce0d594b6388c882f57b84dc8d92";
+      sha256 = "bbf2d87c8a87805cd83ee34aaab7594b68f26d09f3718ed0e4bb1434c17bc025";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/id/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/id/Firefox%20161.0.1.dmg";
       locale = "id";
       arch = "mac";
-      sha256 = "a5f48e497904a1a246d0caa779c05c773cfac14ae9a356a579a1a136def969c3";
+      sha256 = "f685dfa1156b43f0f12a6bfb0f083aecee4e1b89287b92ed95f779648755c1af";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/is/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/is/Firefox%20161.0.1.dmg";
       locale = "is";
       arch = "mac";
-      sha256 = "f16a00c4db599afcffab7996d21b45c4d110c3cb2c5fcfc2f560d7b1785a81fb";
+      sha256 = "f9a3ed2442a056a7dabd5c4e38ed7a9f559351dd21512497f4bbf558fd5412b2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/it/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/it/Firefox%20161.0.1.dmg";
       locale = "it";
       arch = "mac";
-      sha256 = "58b33ab0366d45bfbf24d6eac9bffd2be933377ebb16645daa496e7e154d8e1c";
+      sha256 = "c90d134e7d64a1cde21551f05bee4f4cdbb9792d0be1d710e435e95d0df831aa";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ja-JP-mac/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ja-JP-mac/Firefox%20161.0.1.dmg";
       locale = "ja-JP-mac";
       arch = "mac";
-      sha256 = "5edb91726f9c01414b6fe68e48271b86d979644a521e1832deff148fe554010c";
+      sha256 = "2348f590f03896309be7db55db49451f770371c656ad1d395ef99a941379fe84";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ka/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ka/Firefox%20161.0.1.dmg";
       locale = "ka";
       arch = "mac";
-      sha256 = "8d4b3da4fbfc8215c516b7bd06b6827d616a541d6a6a244e39e181d24fec0401";
+      sha256 = "5e89008f1468ae455da7adb72fd6de99bf3fd233d04a2b268f395569dba17d6e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/kab/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/kab/Firefox%20161.0.1.dmg";
       locale = "kab";
       arch = "mac";
-      sha256 = "ba15fa7b5e5819a6e79a18908f282028f1cd05ed4cb9ff1ac34201ef7211e61d";
+      sha256 = "626db7c02df50df3ebde6e4bd2439d870858c37024de9a5453636b69f1724352";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/kk/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/kk/Firefox%20161.0.1.dmg";
       locale = "kk";
       arch = "mac";
-      sha256 = "9f06396a5468254b6ae8bb24a4a138950cb51fc756438c04f1914e80d7f002ea";
+      sha256 = "1b5b3f8add51a05c3ee2858f824e98356ced834ff5b0f318d1c1c9d15c343902";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/km/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/km/Firefox%20161.0.1.dmg";
       locale = "km";
       arch = "mac";
-      sha256 = "d72887861a807a1068c5002b092ea0efd0d2095c60d857a03c36cc84cc8c4224";
+      sha256 = "75347de847696705091ab4cd4a92fd31d0074c0f339c121015f224dce2f38fb5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/kn/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/kn/Firefox%20161.0.1.dmg";
       locale = "kn";
       arch = "mac";
-      sha256 = "64dfc0158ab66fc5e00b75fc38d1aae2a3d04f993c4ba56725357d1d086ecbd3";
+      sha256 = "e3fd0b76611a8fd4f0f51141d83d27dedd4cfd3e9d8140a0305b75482426d32e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ko/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ko/Firefox%20161.0.1.dmg";
       locale = "ko";
       arch = "mac";
-      sha256 = "50286dbb3c27b511f7175b5402e229a6e68afe9bcf0349a5ad93f7e242ab4864";
+      sha256 = "87deff9a1ab4beaf3a6ae5f5908a914bbe8d9f5d4179faa0ade5b8293293fe99";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/lij/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/lij/Firefox%20161.0.1.dmg";
       locale = "lij";
       arch = "mac";
-      sha256 = "9c3d4c46bae32ad2bf0c4faac2d5dc67b0d12fa1d9eaa6d52b13cda825cbaa71";
+      sha256 = "766bcd27bd7de47bb6f788fa8e91d6f04b25907fe01c7201492cb1519a64d2f6";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/lt/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/lt/Firefox%20161.0.1.dmg";
       locale = "lt";
       arch = "mac";
-      sha256 = "203a16b2c70328e8fecd35b58533a0cff3014c8ef37013623fcb492b07537ca9";
+      sha256 = "de965770374df88a94c24d1b3ae400d8743c833b9f6181811d33354c6efb8147";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/lv/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/lv/Firefox%20161.0.1.dmg";
       locale = "lv";
       arch = "mac";
-      sha256 = "e9ebcd1cb344da5f66ca6fe0d053f30de647e98fcf02934146df96867c501f1c";
+      sha256 = "4637862464d7eeed1a0f26a13604a418e5646ef3f4dab7746a394773267ff9f8";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/mk/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/mk/Firefox%20161.0.1.dmg";
       locale = "mk";
       arch = "mac";
-      sha256 = "3ba40866ceb18f7511d268684f0ecec8e23115e9492d3fe7e8b6a27885ef4803";
+      sha256 = "eb98b423dd9b396fa41bc0daaecf42e9cace324e5cbed826fb4c6887769754f0";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/mr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/mr/Firefox%20161.0.1.dmg";
       locale = "mr";
       arch = "mac";
-      sha256 = "d36215335f85288b634df7e9deef0667ac0861cf51a67f8f5d8219f91d3215dd";
+      sha256 = "e24ecd0335c2365106132c726d2d1d584248fb68cb6675799ee3cd9c1a95ed22";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ms/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ms/Firefox%20161.0.1.dmg";
       locale = "ms";
       arch = "mac";
-      sha256 = "7f6e973cc4d056056311464c53402c9eecbb42324c4198a29bcef1a8baa97067";
+      sha256 = "ca0cd294a03db299e512270442dda9ca34c971dbfe982af41227db8bfa6d5694";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/my/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/my/Firefox%20161.0.1.dmg";
       locale = "my";
       arch = "mac";
-      sha256 = "ce70d4f350758a16cc1f20b48fa2baea89d6b12a7aaa3ed7541ed2a4b93a99a7";
+      sha256 = "866091558f14c938abedd53eeee773e771431d56cacb6f260643b80c2cc01f63";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/nb-NO/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/nb-NO/Firefox%20161.0.1.dmg";
       locale = "nb-NO";
       arch = "mac";
-      sha256 = "080c1a3e6961f2709bbc14f6df3b2a2b64c3407ff8ec14b5b6c6ac2ade1de382";
+      sha256 = "26048ba6e945f2312ecabe7b829ebbc169f5777b9bc008a5ece38ad54d16853d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ne-NP/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ne-NP/Firefox%20161.0.1.dmg";
       locale = "ne-NP";
       arch = "mac";
-      sha256 = "7a6ec7837d315809a71d96fd9ab0ee771cfaa5bea9053e9a445c5c09cd210c26";
+      sha256 = "eb2d5e7f9291888243fac12373fec1246da4a3ac355938977e49dc2bdc45722a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/nl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/nl/Firefox%20161.0.1.dmg";
       locale = "nl";
       arch = "mac";
-      sha256 = "1b34f05dd08ef0ee14ff9f6b3c2d9def24a2a6cb5c7801f5671f6f75cb08211c";
+      sha256 = "0886f2c614a20749d11e3fd32a512da80aa91c7df5575deb1c7739cd7c281a8c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/nn-NO/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/nn-NO/Firefox%20161.0.1.dmg";
       locale = "nn-NO";
       arch = "mac";
-      sha256 = "b7752b6eeb9667261d3609c5a9fef83ba06aa6b58607754b9b58b7b2ec2ca88c";
+      sha256 = "160294b9e24e3c12c1df7f84d791ca226eed5521e614c6d0e402c8bffda5d559";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/oc/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/oc/Firefox%20161.0.1.dmg";
       locale = "oc";
       arch = "mac";
-      sha256 = "ce43804b4ba17ab8957311b5836212432c1983964db0778ed2a86af614822aa2";
+      sha256 = "f08b796e63825dd3cb02a9157eeed9c47a408d9473bd7add1f3400d195cd9b0c";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/pa-IN/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/pa-IN/Firefox%20161.0.1.dmg";
       locale = "pa-IN";
       arch = "mac";
-      sha256 = "a6926f521f97d265c650580475bc96604a8343a4c329f4820d2dd7cf628a6b13";
+      sha256 = "f6b38e9bbfaa7ee3aa2e3ec5ff2de841ac714c50f2eb52da1fd778ec8d71dfaa";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/pl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/pl/Firefox%20161.0.1.dmg";
       locale = "pl";
       arch = "mac";
-      sha256 = "f17923b93fed7ab52628e9608f629580e3e4ca62e69174e464a00f310213d3c3";
+      sha256 = "608b5d51afc3e3af1301d7255218b3d3381059ca9707845469646fe3fae4858a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/pt-BR/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/pt-BR/Firefox%20161.0.1.dmg";
       locale = "pt-BR";
       arch = "mac";
-      sha256 = "cbe9b9ec946e90e5b757f13f65d3596fa9c4d0196701fe1c2fdb5e6d070dffb8";
+      sha256 = "a4158ceb055506c79350734067a2b9a58afb8894167cc072c2ceb6e1d9d87c68";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/pt-PT/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/pt-PT/Firefox%20161.0.1.dmg";
       locale = "pt-PT";
       arch = "mac";
-      sha256 = "f63b0078b6c55639b9ed06e97651473f3cc2cfbebd2f69f7819e61e06767accb";
+      sha256 = "ae1c4221fb9fe3931408ad109eabf5b7b730028e998438ba700e30d30cf76c12";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/rm/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/rm/Firefox%20161.0.1.dmg";
       locale = "rm";
       arch = "mac";
-      sha256 = "9e4f437296be2035a7b5c8903c741a8a58aa375dcc0fe68b98193df0d7380064";
+      sha256 = "c846aaa328f9aa9e21023f7ea2111cb6322de9b6a61cf83c917c1955afa7c7b4";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ro/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ro/Firefox%20161.0.1.dmg";
       locale = "ro";
       arch = "mac";
-      sha256 = "6021cabeab5d2ca5d27548c86326c81e364a9c23d9de570b02c88fa764bb5f1e";
+      sha256 = "a633b8eba407af543e989e0990ac1d493c3479f3e78dffb33812616158493ba5";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ru/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ru/Firefox%20161.0.1.dmg";
       locale = "ru";
       arch = "mac";
-      sha256 = "bc768285d00c4eda8e81718459b42aee63b4597443a12d945fde7ca2a46f0a8c";
+      sha256 = "4b2560c9d6df50228b4dde0f9c72a36db3ea0f73e90e69f1573f955a6879bdf9";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sat/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sat/Firefox%20161.0.1.dmg";
       locale = "sat";
       arch = "mac";
-      sha256 = "8b7e9b489a73de5b54b31df402661497e060f72064f8d1c8332599a086aac8b5";
+      sha256 = "55e1b5db06e4d3191f652ba72e0fc2e4982c385311e8c736532a906f59e2dae1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sc/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sc/Firefox%20161.0.1.dmg";
       locale = "sc";
       arch = "mac";
-      sha256 = "fae8cc2b256355f5a247e9f2826b1d0a55346c1204179bd1b7096fa53e1754b8";
+      sha256 = "ae3fac8fdfce870803a37275e0f3dfd13cf9a2f0da39b2c74b41ff36b4ad8e2b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sco/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sco/Firefox%20161.0.1.dmg";
       locale = "sco";
       arch = "mac";
-      sha256 = "131cbfc8f67d24bb87ef3b19975c8b33642674693882275dca759708868017e9";
+      sha256 = "71ed99f57b72a8e137b679707c3e21dd46e58df280e33fc4c633330a9e3ba3e1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/si/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/si/Firefox%20161.0.1.dmg";
       locale = "si";
       arch = "mac";
-      sha256 = "bf6ffc96d64d73a89a9dfc1e1fce03bb6077204458adebbd5f62834687ff379f";
+      sha256 = "f89a7c924d86897f2c89c1e8adc15f1e9000e768fcb1acea2677b037d3c0ad5d";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sk/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sk/Firefox%20161.0.1.dmg";
       locale = "sk";
       arch = "mac";
-      sha256 = "bd1793586c5011a694daf026432e2941dd6b92b2b8518b164c49538d27087a1c";
+      sha256 = "a2cd836d4c23d830c4f497744fbd2477a3fa19bfc6c191f0b1f8fad16ed63b6a";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/skr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/skr/Firefox%20161.0.1.dmg";
       locale = "skr";
       arch = "mac";
-      sha256 = "214caf52beeb56f43e988470c92657798ba4cdb5399fed45112c640e72aef326";
+      sha256 = "f1208c38ef8c6380c0ec99dcd9704e68c620f371afe37718e1210edf38cabd4b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sl/Firefox%20161.0.1.dmg";
       locale = "sl";
       arch = "mac";
-      sha256 = "31b4c41b1aa91d08cc1efae0b24c92f40ae1602d961418c9811de12537514342";
+      sha256 = "aaed209a19b34382b0fbdcd8d5391bd8cfed608427deaede2596916c95500232";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/son/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/son/Firefox%20161.0.1.dmg";
       locale = "son";
       arch = "mac";
-      sha256 = "7ce97a09f730be5c1ac1534f263f04edc63997a06c511a0747dbe319ff5e6069";
+      sha256 = "60bba1e01a3ce8081a422490fdb466888d649d7633698f2b98616532ead7fc42";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sq/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sq/Firefox%20161.0.1.dmg";
       locale = "sq";
       arch = "mac";
-      sha256 = "5495094f0c22987905451b494c408dc282db46ff88f9db61b45113d97d1cf35c";
+      sha256 = "38d75263aa4b5cdf6d168bb514e3f97e0ffbcb47bc7fa57950b7f30774aeb47f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sr/Firefox%20161.0.1.dmg";
       locale = "sr";
       arch = "mac";
-      sha256 = "9bea54a3f550905b9d1cf547e4b2c2935afea2198285d11988fc52638957c66c";
+      sha256 = "a24dbadb1367acae8e8f4456c9a601a7dee383e8db2a6a3b4cac7c5bcc89a036";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/sv-SE/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/sv-SE/Firefox%20161.0.1.dmg";
       locale = "sv-SE";
       arch = "mac";
-      sha256 = "f7e67c545bae1071d6a13e6d67be7661ae2563febcd6b6f49c08c6a2d0d5bb1c";
+      sha256 = "8167353a032955a5f23e6aa6044c28b373a48ce47f4dd8a023bcafbe7ce5e451";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/szl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/szl/Firefox%20161.0.1.dmg";
       locale = "szl";
       arch = "mac";
-      sha256 = "2a2c5e217b66337dc315073d4f301d8fc4aa865ad338d2b8b3f0db6af135d2c6";
+      sha256 = "684584ffbdc49fee25208402c990d9df396a817fd7bf73a4b6576fbbb4f22a31";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ta/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ta/Firefox%20161.0.1.dmg";
       locale = "ta";
       arch = "mac";
-      sha256 = "69324b61268562cb2f8722aa525b9687c891d5d1e756e3cbd4aa8dc9c476981d";
+      sha256 = "88fe0311b82fefda65679c5789860de00e5fc1d76f4d3909ffcc69fc0b228eb1";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/te/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/te/Firefox%20161.0.1.dmg";
       locale = "te";
       arch = "mac";
-      sha256 = "6e4ab21941319d82ba785f5b4ff63828d192b2f4ee089e1da8ac3fd3d6bf36de";
+      sha256 = "4e8003daf014fdba07c014a949e5b2118ddb3218cd7c13648fcae39409945459";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/tg/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/tg/Firefox%20161.0.1.dmg";
       locale = "tg";
       arch = "mac";
-      sha256 = "e79c57afccaa379f1d0f052e5adb74035da056f99153cb2eacdc497ed0ed9d57";
+      sha256 = "7498e62a4f40094443de317e9b6cabe192bb856d8476143cbfcc46149ef02f98";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/th/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/th/Firefox%20161.0.1.dmg";
       locale = "th";
       arch = "mac";
-      sha256 = "27362f3e783ab24b8555d8796768f42e69d3956e7f664210677e9c0901a3edbe";
+      sha256 = "85f4a896fa20f9b2dfbf273f7281ca8341e3590b55158bea10839f530947e08f";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/tl/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/tl/Firefox%20161.0.1.dmg";
       locale = "tl";
       arch = "mac";
-      sha256 = "917e81d9f964cbec3cb8b919ba43d25aa79b1925f39c73efe9afdc6e65731f02";
+      sha256 = "cdf3a284e61be08900f78cd575d8d54a75eff707933670dc8897d03f045dff02";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/tr/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/tr/Firefox%20161.0.1.dmg";
       locale = "tr";
       arch = "mac";
-      sha256 = "797475307f8260b2a76f18321cec7ab2ba3b63778c8c81e9814250c198da2ce4";
+      sha256 = "57e303c2f84221926318ecf90784f6bc45f83dcba205e48614d7d72e7b825a66";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/trs/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/trs/Firefox%20161.0.1.dmg";
       locale = "trs";
       arch = "mac";
-      sha256 = "55e1c09a88ef1a5dd274ad4a303f9074570131af49cbc43f7026586fb030e22d";
+      sha256 = "aa013980c44ff678cc113d82f9cb9bcd8db3b3c948d33fd9a31347704d45d31b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/uk/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/uk/Firefox%20161.0.1.dmg";
       locale = "uk";
       arch = "mac";
-      sha256 = "8c5f5b5e146cb6b65cac03040414cb6d9687c5e01141ae90c5106516b4933872";
+      sha256 = "1dce3552f18272fbb1f1576aaeacfd3002d5aedec0cea2c0b7aa4dc8f6e0057b";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/ur/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/ur/Firefox%20161.0.1.dmg";
       locale = "ur";
       arch = "mac";
-      sha256 = "582297b6ee4c84b5a94f79d7382231a0eb8cf48e6b0f2fbacf192a950ac8c912";
+      sha256 = "0f543a47d5888407c9ed845ab7478cc58c5b207e69c355757dcfd04bfd1c55c0";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/uz/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/uz/Firefox%20161.0.1.dmg";
       locale = "uz";
       arch = "mac";
-      sha256 = "c74bf544538d752d60ab2932fa69d8c3e2414800e1ad4678e657d94cdd03231e";
+      sha256 = "2b05c25d8f0df538182c6c9885cf811657ea3e40cc4e4f1d1f27c4a7442092c2";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/vi/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/vi/Firefox%20161.0.1.dmg";
       locale = "vi";
       arch = "mac";
-      sha256 = "5e9eebc4c0d26297a5e865478fe60c966fffee4280cce3081426cdc621f27325";
+      sha256 = "12930be4bc75ce17c2e192d94cf66a60bd68f1cbc44e17de481c8191787680dc";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/xh/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/xh/Firefox%20161.0.1.dmg";
       locale = "xh";
       arch = "mac";
-      sha256 = "0b62bdd140f0582a042043ec6fac4f403004d921f9cae4f781cb20325a647c17";
+      sha256 = "0c248468309bf7d757b01142dd252331d3bdbe9e81dbd914acf90b186eb3963e";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/zh-CN/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/zh-CN/Firefox%20161.0.1.dmg";
       locale = "zh-CN";
       arch = "mac";
-      sha256 = "be8295f86a38df6e992f837b471fba84655b0860e5be6501f7f39eb5f8658ecb";
+      sha256 = "0f2241b3a4401f5f2804d03b48eb3307bdae16533f306ebf8299b27a2cf485ef";
     }
     {
-      url = "https://archive.mozilla.org/pub/firefox/releases/156.0.1/mac/zh-TW/Firefox%20156.0.1.dmg";
+      url = "https://archive.mozilla.org/pub/firefox/releases/161.0.1/mac/zh-TW/Firefox%20161.0.1.dmg";
       locale = "zh-TW";
       arch = "mac";
-      sha256 = "1460cedff207d83f0a4ee37aad5fe4cd1f50472879008ecfd9606f70c683e27a";
+      sha256 = "1ffcce007d250be6a5b6c4c31022ee6d8461d500b66890d2ec48686b6a8a846a";
     }
   ];
 }

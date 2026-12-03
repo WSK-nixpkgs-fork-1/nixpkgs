@@ -12,7 +12,7 @@
   adwaita-icon-theme,
   dconf,
   gtk3,
-  wxwidgets_3_2,
+  wxwidgets_3_3,
   librsvg,
   cups,
   gsettings-desktop-schemas,
@@ -29,6 +29,7 @@
   libngspice,
   withScripting ? true,
   python3,
+  extraPythonPackages ? ps: [ ],
   withJava ? false,
   jre,
   addons ? [ ],
@@ -45,6 +46,15 @@
 # ```nix
 # kicad = pkgs.kicad.override {
 #   addons = with pkgs.kicadAddons; [ kikit kikit-library ];
+# };
+# ```
+
+# `extraPythonPackages`: Python packages for plugins, added to the wrapper's
+# PYTHONPATH. KiCad itself is not rebuilt.
+#
+# ```nix
+# kicad = pkgs.kicad.override {
+#   extraPythonPackages = ps: [ ps.numpy ];
 # };
 # ```
 
@@ -134,9 +144,9 @@ let
     else
       versionsImport.${baseName}.libVersion.version;
 
-  wxGTK = wxwidgets_3_2;
+  wxGTK = wxwidgets_3_3;
   python = python3;
-  wxPython = python.pkgs.wxpython;
+  wxPython = python.pkgs.wxpython_4_3;
   addonPath = "addon.zip";
   addonsDrvs = map (pkg: pkg.override { inherit addonPath python3; }) addons;
 
@@ -203,6 +213,7 @@ stdenv.mkDerivation rec {
       python.pkgs.six
       python.pkgs.requests
     ]
+    ++ optionals withScripting (extraPythonPackages python.pkgs)
     ++ addonsDrvs;
 
   nativeBuildInputs = [ makeWrapper ] ++ optionals withScripting [ python.pkgs.wrapPython ];
@@ -289,10 +300,11 @@ stdenv.mkDerivation rec {
         "gerbview"
         "pcb_calculator"
         "pl_editor"
-        "bitmap2component"
         "kicad-cli"
-      ];
-      utils = [
+      ]
+      # removed upstream after 10.0
+      ++ optionals stable [ "bitmap2component" ];
+      utils = optionals stable [
         "dxf2idf"
         "idf2vrml"
         "idfcyl"

@@ -36,8 +36,6 @@ python.pkgs.buildPythonApplication (finalAttrs: {
   version = "2026.2.1";
   pyproject = true;
 
-  __structuredAttrs = true;
-
   src = fetchFromGitHub {
     owner = "pretalx";
     repo = "pretalx";
@@ -91,6 +89,7 @@ python.pkgs.buildPythonApplication (finalAttrs: {
     "pillow"
     "publicsuffixlist"
     "python-dateutil"
+    "redis"
     "reportlab"
     "requests"
     "rules"
@@ -145,7 +144,8 @@ python.pkgs.buildPythonApplication (finalAttrs: {
       psycopg2
     ];
   };
-  postBuild = ''
+
+  preBuild = ''
     # Generate all static files and translations, see
     # https://docs.pretalx.org/administrator/commands.html#python-m-pretalx-rebuild
     PYTHONPATH=$PYTHONPATH:./src python -m pretalx rebuild

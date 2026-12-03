@@ -3,6 +3,7 @@
   buildGoModule,
   fetchFromGitHub,
   tantivy-go,
+  zstd,
   versionCheckHook,
   nix-update-script,
 }:
@@ -10,20 +11,23 @@ buildGoModule (finalAttrs: {
   __structuredAttrs = true;
 
   pname = "anytype-cli";
-  version = "0.3.7";
+  version = "0.4.0";
 
   src = fetchFromGitHub {
     owner = "anyproto";
     repo = "anytype-cli";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-79YLYbS0pj3n6t+gIvyb7qBmeARJNTuxll4BWt1WMRs=";
+    hash = "sha256-RDWCFPvQISjpjLnmwJMvzfDODGQEEJW/Mt2cpDnx1ns=";
   };
 
-  vendorHash = "sha256-XgZD2klVYwa78AMSs2nPptgzo9xM+Ishs/rUvjVFZks=";
+  vendorHash = "sha256-nEJ/EwagspWVCr13oTwOSdxdeb0Or+tcwNs2bJV/OjM=";
   proxyVendor = true;
 
   env.CGO_ENABLED = 1;
   env.CGO_LDFLAGS = "-L${tantivy-go}/lib";
+
+  buildInputs = [ zstd ];
+  env.NIX_LDFLAGS = "-lzstd";
 
   ldflags = [
     "-s"

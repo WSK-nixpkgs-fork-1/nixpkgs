@@ -1,14 +1,14 @@
 {
   "aarch64-darwin": {
-    "version": "3.10.31",
-    "vscodeVersion": "1.126.0",
-    "url": "https://windsurf-stable.codeiumdata.com/darwin-arm64/stable/b98cc43128712ba73c60cca73876f58a710aaa27/Devin-darwin-arm64-3.10.31.zip",
-    "sha256": "beb08d1269b7b91d8d64a96b5bb270ebbd9f792217fe526934a9392d69fb5bb8"
+    "version": "3.15.14",
+    "vscodeVersion": "1.141.2",
+    "url": "https://windsurf-stable.codeiumdata.com/darwin-arm64/stable/cfa79668e1a5e000e036cea74fc23449b0aedec3-c16c32bf7d9d42345cd0c798c527a68e/Devin-darwin-arm64-3.15.14.zip",
+    "sha256": "58080564d26278713e3ddbf8429a7be890c3dbfac13c67463a73e8a88cec6b2e"
   },
   "x86_64-linux": {
-    "version": "3.10.31",
-    "vscodeVersion": "1.126.0",
-    "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/b98cc43128712ba73c60cca73876f58a710aaa27/Devin-linux-x64-3.10.31.tar.gz",
-    "sha256": "b3ddf1098c11255354d60a0778d7033989eaed85a37bbd55df90167f42eb5346"
+    "version": "3.15.14",
+    "vscodeVersion": "1.141.2",
+    "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/cfa79668e1a5e000e036cea74fc23449b0aedec3-c16c32bf7d9d42345cd0c798c527a68e/Devin-linux-x64-3.15.14.tar.gz",
+    "sha256": "6cd616eae9890237d2b77d0d410fc6f83151eacce0c862bfb707e2c5d9eac703"
   }
 }

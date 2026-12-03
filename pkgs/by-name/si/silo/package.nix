@@ -36,16 +36,16 @@ buildGo127Module (finalAttrs: {
   __structuredAttrs = true;
 
   pname = "silo";
-  version = "2026-09-16T00-00-00Z";
+  version = "2026-11-12T00-00-00Z";
 
   src = fetchFromGitHub {
     owner = "pgsty";
     repo = "silo";
     tag = "RELEASE.${finalAttrs.version}";
-    hash = "sha256-M9sBb2pFY00kYCUBk2ctWEM4xraEXdGcaEgvzQna+9w=";
+    hash = "sha256-29Mm2gvnZEZ71Ib0hP8hMGmpn7EiWu7KnMVPj1sJP8U=";
   };
 
-  vendorHash = "sha256-STpltATG8UVhJMuUn3NeNOpHLv3jBdtyheB0jQ28qjY=";
+  vendorHash = "sha256-OuyZPq8bgg7hOJOymbZX9536KAaCUvQ4N1GkqbhbkZE=";
 
   subPackages = [ "." ];
 

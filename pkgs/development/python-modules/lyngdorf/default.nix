@@ -1,5 +1,6 @@
 {
   lib,
+  aiohttp,
   attrs,
   buildPythonPackage,
   fetchFromGitHub,
@@ -10,19 +11,22 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "lyngdorf";
-  version = "1.10.0";
+  version = "2.3.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "fishloa";
     repo = "lyngdorf";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-CXKDXaCwn9n3VprpS5JuKXI/zOEPPgv94cyhEtDEknw=";
+    hash = "sha256-N9bKFHpZF9PR8W+WpWy+rza9lVA7bRdIr/7hK+VE9EM=";
   };
 
   build-system = [ poetry-core ];
 
-  dependencies = [ attrs ];
+  dependencies = [
+    aiohttp
+    attrs
+  ];
 
   nativeCheckInputs = [
     pytest-asyncio

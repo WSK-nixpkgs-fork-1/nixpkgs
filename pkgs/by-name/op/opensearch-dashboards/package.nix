@@ -2,6 +2,7 @@
   lib,
   stdenv,
   fetchurl,
+  nixosTests,
 
   # nativeBuildInputs
   makeWrapper,
@@ -22,7 +23,7 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "opensearch-dashboards";
-  version = "3.8.0";
+  version = "3.10.0";
 
   src =
     finalAttrs.passthru.sources.${stdenv.hostPlatform.system}
@@ -51,11 +52,11 @@ stdenv.mkDerivation (finalAttrs: {
     sources = {
       "aarch64-linux" = fetchurl {
         url = "https://artifacts.opensearch.org/releases/bundle/opensearch-dashboards/${finalAttrs.version}/opensearch-dashboards-${finalAttrs.version}-linux-arm64.tar.gz";
-        hash = "sha256-J6n9u0LmjxCHGELZWnRreHmpre0YYKNsIu+yWOpLmFs=";
+        hash = "sha256-BBsLTS+ANBiANP8InkzNRq/3PH7D/3qde5VIFNS8io8=";
       };
       "x86_64-linux" = fetchurl {
         url = "https://artifacts.opensearch.org/releases/bundle/opensearch-dashboards/${finalAttrs.version}/opensearch-dashboards-${finalAttrs.version}-linux-x64.tar.gz";
-        hash = "sha256-cN9Zd4e1qLt4o7by8i4Xv5VoNTzQ7uh6OPND+s/kqyw=";
+        hash = "sha256-3QHxkRL8Q6WC0uZjlTX14P65Z6rH+uS34XcW7mVpAH4=";
       };
     };
     updateScript = writeShellScript "update-opensearch-dashboards" ''
@@ -76,6 +77,7 @@ stdenv.mkDerivation (finalAttrs: {
         update-source-version "opensearch-dashboards" "$NEW_VERSION" --ignore-same-version --source-key="sources.$platform"
       done
     '';
+    tests.nixos = nixosTests.opensearch-dashboards;
   };
 
   __structuredAttrs = true;

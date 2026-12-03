@@ -13,24 +13,27 @@
 }:
 let
   php = php85;
-  version = "6.6.6";
+  version = "6.7.14";
 
   # Release tarball contains translations downloaded from crowdin
   releaseTarball = fetchzip {
+    pname = "firefly-iii-release-tarball";
+    inherit version;
     url = "https://github.com/firefly-iii/firefly-iii/releases/download/v${version}/FireflyIII-v${version}.tar.gz";
     stripRoot = false;
-    hash = "sha256-ejXSfrsmHfbR5KpVo9VxXEsJWZ2ejS55JPl9P/6QzH8=";
+    hash = "sha256-NUhcRzX+P9PLFiWSrdLa02uPq4AIoukauoo+SfDysAE=";
   };
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "firefly-iii";
   inherit version;
+  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "firefly-iii";
     repo = "firefly-iii";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-OfdMx0qiEszFRsgZlF7KILLNA+XBzcD4c2oWIzdIGfk=";
+    hash = "sha256-ueB6AXtV7RiEF0kcaRzXxEaUuA8H1qU0swSoWcobTSc=";
   };
 
   buildInputs = [ php ];
@@ -48,18 +51,17 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     inherit (finalAttrs) pname src version;
     composerStrictValidation = true;
     strictDeps = true;
-    vendorHash = "sha256-pdgXnNTE3iQ/v6t23nc7FojvVbB74W1AhiP7Z1XACUA=";
+    vendorHash = "sha256-0juMVHFPy+AZtTUYHFRUJBHf00bCuQHT2MTG1TcVcYE=";
   };
 
   npmDeps = fetchNpmDeps {
     inherit (finalAttrs) src;
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
-    hash = "sha256-7RvuwFI7NrPwjkS0Lz56ItcHAPt2Sp3iarod+FrNon0=";
+    hash = "sha256-Pjh39ALj+g123xjtS4SL9BgK28t3lziaHeuSdhAJGw0=";
   };
 
   preInstall = ''
-    npm run prod --workspace=v1
-    npm run build --workspace=v2
+    npm run build --workspace=v3
   '';
 
   passthru = {
@@ -68,8 +70,8 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     tests = nixosTests.firefly-iii;
     updateScript = nix-update-script {
       extraArgs = [
-        "--version-regex"
-        "v(\\d+\\.\\d+\\.\\d+)"
+        "--version-regex=v(\\d+\\.\\d+\\.\\d+)"
+        "--subpackage=releaseTarball"
       ];
     };
   };
@@ -80,6 +82,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
     # Copy language files from release tarball (contains all translations)
     cp -r ${finalAttrs.passthru.releaseTarball}/resources/lang/* $out/resources/lang/
+    cp -r ${finalAttrs.passthru.releaseTarball}/public/v3/i18n/* $out/public/v3/i18n/
 
     rm -R $out/share $out/storage $out/bootstrap/cache $out/node_modules
     ln -s ${dataDir}/storage $out/storage

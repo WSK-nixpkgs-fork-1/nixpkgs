@@ -9,13 +9,13 @@
 }:
 mkLibretroCore {
   core = "mame";
-  version = "0-unstable-2026-09-24";
+  version = "0-unstable-2026-12-01";
 
   src = fetchFromGitHub {
     owner = "libretro";
     repo = "mame";
-    rev = "9069f39340f2d2b1795df8e71bb1d3d0fbc76598";
-    hash = "sha256-mZMddr5uaJusRKkFet2c0/M//FOnx1hFB92Ios84RVI=";
+    rev = "cbcc82810e126c0fdb6fbae4ecef66bf71ff3dde";
+    hash = "sha256-x2vD7Yga92CTy7i2ERfJchj4HQAWldApbCHZdzQ+4Lw=";
     fetchSubmodules = true;
   };
 

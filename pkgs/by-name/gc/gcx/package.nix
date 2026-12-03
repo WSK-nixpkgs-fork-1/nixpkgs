@@ -9,16 +9,16 @@
 
 buildGoModule (finalAttrs: {
   pname = "gcx";
-  version = "1.3.1";
+  version = "1.9.1";
 
   src = fetchFromGitHub {
     owner = "grafana";
     repo = "gcx";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-U+iy121v9VJSIipo7ul6HDFVmLQehZsZzZjbxhFu3v4=";
+    hash = "sha256-ehNAONaop/2Pde2C+pxx276rY0KavgrfPPRKp/RrzmU=";
   };
 
-  vendorHash = "sha256-1XEIVRiUUCFFGU0sloavpGDBhV+HrqljfpXi/MieULI=";
+  vendorHash = "sha256-heXBPlfpB6oDlrIe9O4TDrIad+N8iM4oQ7/tWWNGEKw=";
 
   subPackages = [ "cmd/gcx" ];
 

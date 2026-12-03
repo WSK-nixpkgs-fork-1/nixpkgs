@@ -8,16 +8,16 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "nezha-agent";
-  version = "2.3.5";
+  version = "2.5.0";
 
   src = fetchFromGitHub {
     owner = "nezhahq";
     repo = "agent";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-8rrzMaaY8DZecaY6JNyvBJVVPH02Y6ghaVJBInTViBY=";
+    hash = "sha256-DW82DWoUTPfT/yGiim++uAwBpOdIZpgs1bo9DKKtjzY=";
   };
 
-  vendorHash = "sha256-hgYeFu7oo5dW1/rBgybVjY25EDdVnL9xmzXpfvLU4/c=";
+  vendorHash = "sha256-/P2emb7AgKQz7tOnnsKm5udmxduqgdbYB97x6QkdDBU=";
 
   ldflags = [
     "-s"
@@ -25,6 +25,8 @@ buildGoModule (finalAttrs: {
     "-X main.arch=${stdenv.hostPlatform.system}"
   ];
 
+  # some tests bind to localhost
+  __darwinAllowLocalNetworking = true;
   checkFlags =
     let
       # Skip tests that require network access
@@ -33,6 +35,12 @@ buildGoModule (finalAttrs: {
         "TestGeoIPApi"
         "TestFetchGeoIP"
         "TestCloudflareDetection"
+      ]
+      ++ lib.optionals stdenv.hostPlatform.isDarwin [
+        # os/user.Current() cannot resolve the Nix build UID
+        "TestTask_RejectsMalformedFrame_OpOnlyCommandsUseLegacyBehavior/list_falls_back_to_home_directory"
+        # macOS system certificate verification (trustd) is unavailable in the Nix sandbox (OSStatus -26276)
+        "TestUTLSRoundTripperRejectsUntrustedServerCertificate"
       ];
     in
     [ "-skip=^${builtins.concatStringsSep "$|^" skippedTests}$" ];
@@ -61,7 +69,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Agent of Nezha Monitoring";
     homepage = "https://github.com/nezhahq/agent";
-    license = lib.licenses.asl20;
+    license = lib.licenses.wtfpl;
     maintainers = with lib.maintainers; [ moraxyc ];
     mainProgram = "nezha-agent";
   };

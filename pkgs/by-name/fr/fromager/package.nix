@@ -1,20 +1,21 @@
 {
   lib,
   fetchFromGitHub,
+  gitMinimal,
   python3Packages,
   writableTmpDirAsHomeHook,
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "fromager";
-  version = "0.97.0";
+  version = "0.105.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "python-wheel-build";
     repo = "fromager";
     tag = finalAttrs.version;
-    hash = "sha256-u+avrDFOWhpPMXjY5ZlAprjinkUxY1nUqbGtndrbMkY=";
+    hash = "sha256-RTu0wjfO5o1ByjNMK5YllqW9eg/dI62H6GRSEBbZ9tg=";
   };
 
   build-system = with python3Packages; [
@@ -46,7 +47,9 @@ python3Packages.buildPythonApplication (finalAttrs: {
   ];
 
   nativeCheckInputs = with python3Packages; [
+    gitMinimal
     pytestCheckHook
+    pytest-socket
     pytest-xdist
     requests-mock
     spdx-tools
@@ -54,15 +57,6 @@ python3Packages.buildPythonApplication (finalAttrs: {
     uv
     writableTmpDirAsHomeHook
   ];
-
-  # Some tests launch ignored background requests to placeholder URLs. Avoid
-  # backoff retries: https://github.com/python-wheel-build/fromager/pull/1348
-  env.FROMAGER_HTTP_RETRIES = 0;
-
-  # Tests share repository directories and race during setup:
-  # https://github.com/python-wheel-build/fromager/pull/1349
-  dontUsePytestXdist = true;
-  pytestFlags = [ "--numprocesses=0" ];
 
   pythonImportsCheck = [
     "fromager"

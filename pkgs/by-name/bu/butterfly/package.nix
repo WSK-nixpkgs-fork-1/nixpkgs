@@ -9,23 +9,20 @@
   dart,
 }:
 
-let
+flutter344.buildFlutterApplication (finalAttrs: {
+  pname = "butterfly";
   version = "2.5.5";
 
   src = fetchFromGitHub {
     owner = "LinwoodDev";
     repo = "Butterfly";
-    tag = "v${version}";
+    tag = "v${finalAttrs.version}";
     hash = "sha256-TRIchx3BK+ImF+oORU922BeOnUKG8nvyOh8luLTpi5E=";
   };
-in
-flutter344.buildFlutterApplication {
-  pname = "butterfly";
-  inherit version src;
 
   pubspecLock = lib.importJSON ./pubspec.lock.json;
 
-  sourceRoot = "${src.name}/app";
+  sourceRoot = "${finalAttrs.src.name}/app";
 
   gitHashes = lib.importJSON ./git-hashes.json;
 
@@ -37,7 +34,9 @@ flutter344.buildFlutterApplication {
     pubspecSource =
       runCommand "pubspec.lock.json"
         {
-          inherit src;
+          inherit (finalAttrs) src;
+          strictDeps = true;
+          __structuredAttrs = true;
           nativeBuildInputs = [ yq-go ];
         }
         ''
@@ -76,15 +75,17 @@ flutter344.buildFlutterApplication {
     description = "Note taking app where your ideas come first";
     homepage = "https://github.com/LinwoodDev/Butterfly";
     mainProgram = "butterfly";
-    license = with lib.licenses; [
-      agpl3Plus
-      cc-by-sa-40
-      asl20
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Only
+        cc-by-sa-40
+        asl20
+      ];
     maintainers = [ ];
     platforms = [
       "aarch64-linux"
       "x86_64-linux"
     ];
   };
-}
+})

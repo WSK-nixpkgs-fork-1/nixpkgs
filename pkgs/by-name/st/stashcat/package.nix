@@ -24,11 +24,11 @@
 stdenv.mkDerivation (finalAttrs: {
 
   pname = "stashcat";
-  version = "6.54.1";
+  version = "6.59.0";
 
   src = fetchurl {
     url = "http://deb.stashcat.com/repo01/dists/stashcat-dc/main/binary-amd64/stashcat-dc/${finalAttrs.pname}_${finalAttrs.version}_amd64.deb";
-    hash = "sha512-S5YWA+X6W3PcwnbHSJ3rDFA1Y/tqTV2pbm+FZx2p9WeFvtSJnTELCPTWKGzbZTcGhU14Dj/ispRRqJdkmzoUPg==";
+    hash = "sha512-ezOPPwJTDLLz81ddZg6Tft4ta3Jh1LQPZEAHz94oIDoc9fM9Tn5Qj3IAncvDKDXE5bEzKohWfhC1dEOZYGT8UQ==";
   };
 
   strictDeps = true;

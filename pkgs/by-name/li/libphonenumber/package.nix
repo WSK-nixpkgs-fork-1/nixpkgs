@@ -15,13 +15,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "libphonenumber";
-  version = "9.0.40";
+  version = "9.0.43";
 
   src = fetchFromGitHub {
     owner = "google";
     repo = "libphonenumber";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-YCHKHT/GjIzJZZ7HdXtkZtVbZh4TJcCqMLkoDXOzXFk=";
+    hash = "sha256-+pxQPfncVuMfVCgp/TWPx4A3Lh7EtW1sQll+8CIW6OE=";
   };
 
   patches = [

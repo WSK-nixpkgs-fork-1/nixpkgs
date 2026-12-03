@@ -9,7 +9,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "arity";
-  version = "0.23.0";
+  version = "0.32.0";
 
   __structuredAttrs = true;
 
@@ -17,10 +17,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "jolars";
     repo = "arity";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-E5oy9XMoCq5NbRXTZv7FBiP5fLMnwYPC1oiUWJHnKN8=";
+    hash = "sha256-94xRf0VDEs7UL/acsksDiMB+bbCxSLn4TvIXIEyqHE4=";
   };
 
-  cargoHash = "sha256-Sx/Y6eY3YL91JQQKTEsY4O43o+NrzcRMLUZwC1Ykuow=";
+  cargoHash = "sha256-5VNG0lo74PaMW4acNQH9fzLX71VlXDB57gMrBAGcxOQ=";
 
   nativeBuildInputs = [
     installShellFiles

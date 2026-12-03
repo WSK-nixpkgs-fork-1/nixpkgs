@@ -9,7 +9,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "badness";
-  version = "0.24.0";
+  version = "0.29.1";
 
   __structuredAttrs = true;
 
@@ -17,10 +17,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "jolars";
     repo = "badness";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-kc+gM3Vr2gyySwXLBunuL5uihlkYhPi6VW4IhpkigMs=";
+    hash = "sha256-2+J7Uj8nlZab8Ha7BTmkMMkfKcZ+L+luO8U5fU5yfJ8=";
   };
 
-  cargoHash = "sha256-IeYGMF+iG/gSPs4HSaqm0ekZ1WMeKuf1qjNF6EMWvsI=";
+  cargoHash = "sha256-4ATtbz4dvyueL1wm2WK5ikdz0zZB32USmafc89uketY=";
 
   nativeBuildInputs = [
     installShellFiles

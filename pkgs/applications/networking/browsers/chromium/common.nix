@@ -7,6 +7,7 @@
   fetchFromGitHub,
   fetchFromGitiles,
   fetchNpmDeps,
+  fetchzip,
   rustPlatform,
   buildGoModule,
   buildPackages,
@@ -156,6 +157,14 @@ let
     in
     attrs: lib.concatStringsSep " " (lib.attrValues (lib.mapAttrs toFlag attrs));
 
+  # Our libxslt is vulnerable to [CVE-2026-125350] (zero-day) and other CVEs the vendored
+  # version in chromium carries [patches] for. Exclude electron for now to spare us some
+  # rebuilds and because electon did not backport and release the fix for CVE-2026-125350 yet.
+  #
+  # [CVE-2026-125350]: https://chromium-review.googlesource.com/c/chromium/src/+/8762073
+  # [patches]: https://chromium.googlesource.com/chromium/src/+/refs/tags/157.0.8103.50/third_party/libxslt/chromium/
+  withSystemXslt = isElectron;
+
   # https://source.chromium.org/chromium/chromium/src/+/master:build/linux/unbundle/replace_gn_files.py
   gnSystemLibraries = [
     # TODO:
@@ -169,8 +178,12 @@ let
     # //third_party/libavif:libavif_enc(//build/toolchain/linux/unbundle:default)
     #   needs //third_party/libwebp:libwebp_sharpyuv(//build/toolchain/linux/unbundle:default)
     # "libwebp"
+  ]
+  ++ lib.optionals withSystemXslt [
     "libxml"
     "libxslt" # depends on libxml, always remove or re-add as a pair
+  ]
+  ++ [
     # "opus"
   ];
 
@@ -205,18 +218,59 @@ let
     ];
   };
 
+  _crubit =
+    {
+      "156" = {
+        version = "0-unstable-2026-09-09";
+        rev = "a355b02da81bc9f350925c73ec0322ce4d5140f1";
+        hash = "sha256-Z2wsYe2Tln+CeAV9naC1QRnmvrz3HZXF06cNIp1RqU4=";
+        cargoHash = "sha256-5EB6yTk+eGffjUK/TXf6ZxCU0p05Dh1nL8q3Nl6TiiY=";
+      };
+      "157" = {
+        version = "0-unstable-2026-09-30";
+        rev = "20dc640430bd60ff2f7f8dbf69c311c5f807adde";
+        hash = "sha256-rfqmDsqdABuUIDHOu+pLjExbWMbhdvB5U82oxvCTBHA=";
+        cargoHash = "sha256-oTuGEb0NK+pC9X6kwt6C6qFW6sIWp6j+m5ySv3VXgVA=";
+      };
+      "158" = {
+        version = "0-unstable-2026-10-15";
+        rev = "d757594f6f7ac27c0cf9c8ea63d9136f8e1f77ae";
+        hash = "sha256-0I3zO0Kit6Cu2AuEXJ7Gr1wa5tVlvS+b8kw3NUBfvns=";
+        cargoHash = "sha256-yp57PHbCMy4YDXfsqdt9ZPSL5ZDYylM2DQxQYJng7fA=";
+      };
+    }
+    .${lib.versions.major upstream-info.version};
+
   crubit = rustPlatform.buildRustPackage (finalAttrs: {
     pname = "crubit";
-    version = "0-unstable-2026-09-11";
+
+    inherit (_crubit) version cargoHash;
 
     src = fetchFromGitiles {
       url = "https://chromium.googlesource.com/external/github.com/google/crubit.git";
       # https://chromium.googlesource.com/chromium/src/+/154.0.8037.57/tools/rust/update_rust.py#48
-      rev = "69b85cba43f85a6439dc0be86a6fe424bb07a100";
-      hash = "sha256-hSN4ZW3LsN3cerv3h3whAYLDZuoE6YaLuR9WY48P3E0=";
+      inherit (_crubit) rev hash;
     };
 
-    cargoHash = "sha256-xJWYE0gfEkf0WvrkaDkXiOYwvrlQGqa7QxkosXKH6UQ=";
+    patches =
+      lib.optionals (!chromiumVersionAtLeast "157") [
+        (fetchpatch {
+          # needed for patch below
+          name = "partial-rustfmt.patch";
+          # https://github.com/google/crubit/pull/2151
+          url = "https://github.com/google/crubit/commit/3ed0fa613223e09172e22363953f6587fe5d8bb7.patch";
+          includes = [ "cc_bindings_from_rs/rustversion_impl.rs" ];
+          hash = "sha256-+JMYo6ujPF4lQNUUAXwV6D2A4Ss39y8fh+V9lv8BZ2I=";
+        })
+      ]
+      ++ lib.optionals (!chromiumVersionAtLeast "158") [
+        (fetchpatch {
+          name = "fix-rust-1.99-compat.patch";
+          # https://github.com/google/crubit/pull/2204
+          url = "https://github.com/google/crubit/commit/943b515b25ca3868050b3ea3410b0b979ccc28a2.patch";
+          hash = "sha256-pgoAX+pjliRM230w2GS07hbrR2USe5heQP4ETjiacrA=";
+        })
+      ];
 
     buildInputs = [
       buildPackages.rustc.llvmPackages.llvm
@@ -238,8 +292,11 @@ let
     pname = "gnrt";
     version = "0-unstable";
 
-    src = chromiumDeps."src";
-    sourceRoot = "tools/crates/gnrt";
+    # TODO: Rework how chromium and electron pass src to gnrt or offload gnrt entirely
+    src = upstream-info.gclientDeps."src".path or chromiumDeps."src";
+    sourceRoot =
+      lib.optionalString (!finalAttrs.src.unpack or false) "${finalAttrs.src.name}/"
+      + "tools/crates/gnrt";
 
     # -vendor-staging does not inherit zstd from top-level, so we need
     # to use rustPlatform.fetchCargoVendor despite rustPlatform.buildRustPackage
@@ -251,7 +308,7 @@ let
         sourceRoot
         ;
       nativeBuildInputs = [ zstd ];
-      hash = "sha256-RO1fJ4Qgt5CxcEwtZT+7SZx7XqiaAmURK3DdEnzIP2k=";
+      hash = "sha256-hb/HSco4PeudjnZFGb2+IHw4rQ7ShI42XWqKOwdgrb4=";
     };
 
     nativeBuildInputs = [
@@ -270,13 +327,13 @@ let
   # https://chromium.googlesource.com/devtools/devtools-frontend/+/66df492aaa0129d090937e933dd44c5389ab24d2/package.json#57
   esbuild = buildGoModule (finalAttrs: {
     pname = "esbuild";
-    version = "0.25.1";
+    version = "0.28.2";
 
     src = fetchFromGitHub {
       owner = "evanw";
       repo = "esbuild";
       tag = "v${finalAttrs.version}";
-      hash = "sha256-vrhtdrvrcC3dQoJM6hWq6wrGJLSiVww/CNPlL1N5kQ8=";
+      hash = "sha256-I1u+9U5Oj/KzxSjCxwyitwSuDKimatkbC3R2OtaUsfM=";
     };
 
     vendorHash = "sha256-+BfxCyg0KkDQpHt/wycy/8CTG6YBA/VJvJFhhzUnSiQ=";
@@ -357,6 +414,30 @@ let
     ) chromiumDeps
   );
 
+  npmDeps_chromium-bidi =
+    (fetchNpmDeps {
+      src = chromiumDeps."src";
+      sourceRoot = "${chromiumDeps."src".name}/third_party/chromium-bidi";
+      hash = "sha256-VSIoits97mKHHhLRxh7zVLn8p3ZN9LGL8jRQsKmCyEE=";
+    }).overrideAttrs
+      (_: {
+        # TODO: npmRegistryOverridesString does not appear to work for airlock-proxy.uplink.goog:999
+        postPatch = ''
+          substituteInPlace package-lock.json \
+            --replace-fail "http://airlock-proxy.uplink.goog:999/npm/artifact-foundry-prod/ah-3p-staging-npm/" "https://registry.npmjs.org/"
+        '';
+      });
+
+  # FIXME: We can't use fetchNpmDeps for third_party/devtools-frontend because of:
+  # "warning: 755 out of 759 packages (99.5%) are missing 'resolved' URLs and will not be cached."
+  npmDeps_devtools-frontend = fetchzip {
+    # https://chromium.googlesource.com/devtools/devtools-frontend/+/047c90eca37c7170d826d72245d5df9281989cf3/DEPS#273
+    url = "https://commondatastorage.googleapis.com/chromium-nodejs/devtools-frontend/c67f72622077f8d20a0d641e63f95772120577b846ace3e3d434db9f13188350";
+    extension = "tar.gz";
+    stripRoot = false;
+    hash = "sha256-mNnTa+1IcJzCDV7rrpgQ2XabvcO6b/ltr8o09UXeZhY=";
+  };
+
   base = rec {
     pname = "${lib.optionalString ungoogled "ungoogled-"}${packageName}-unwrapped";
     inherit (upstream-info) version;
@@ -375,10 +456,16 @@ let
     npmDeps =
       (fetchNpmDeps {
         src = chromiumDeps."src";
-        sourceRoot = npmRoot;
+        sourceRoot =
+          lib.optionalString (!chromiumDeps."src".unpack or false) "${chromiumDeps."src".name}/" + npmRoot;
         hash = upstream-info.deps.npmHash;
       }).overrideAttrs
         (p: {
+          # TODO: npmRegistryOverridesString does not appear to work for airlock-proxy.uplink.goog:999
+          postPatch = lib.optionalString (chromiumVersionAtLeast "157") ''
+            substituteInPlace package-lock.json \
+              --replace-fail "http://airlock-proxy.uplink.goog:999/npm/artifact-foundry-prod/ah-3p-staging-npm/" "https://registry.npmjs.org/"
+          '';
           nativeBuildInputs = p.nativeBuildInputs or [ ] ++ [ zstd ];
         });
 
@@ -433,8 +520,12 @@ let
       libusb1
       re2
       ffmpeg
+    ]
+    ++ lib.optionals withSystemXslt [
       libxslt
       libxml2
+    ]
+    ++ [
       nasm
       nspr
       nss
@@ -490,8 +581,12 @@ let
       libusb1
       re2
       ffmpeg
+    ]
+    ++ lib.optionals withSystemXslt [
       libxslt
       libxml2
+    ]
+    ++ [
       nasm
       nspr
       nss
@@ -613,7 +708,7 @@ let
         hash = "sha256-Ho5I33FOgtYHvKSZlWXWuBaqnSHqy4+f6EZdiL+/rRQ=";
       })
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "154" && !ungoogled) [
+    ++ lib.optionals (versionRange "154" "155" && !ungoogled) [
       # Error: Cannot find module @rollup/rollup-linux-x64-gnu.
       # Essentially build-with-wasm-rollup.patch from the not yet merged PR for M154:
       # https://github.com/ungoogled-software/ungoogled-chromium/pull/3966
@@ -706,11 +801,16 @@ let
       # clang++: error: unknown argument: '-fsanitize-ignore-for-ubsan-feature=return'
       ./patches/chromium-149-llvm-22.patch
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "153" && lib.versionOlder llvmVersion "23") [
+    ++ lib.optionals (versionRange "153" "155" && lib.versionOlder llvmVersion "23") [
       # Rebased variant of the patch above
       ./patches/chromium-153-llvm-22.patch
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "149" && stdenv.hostPlatform.isAarch64) [
+    ++ lib.optionals (chromiumVersionAtLeast "155" && lib.versionOlder llvmVersion "23") [
+      # Extended variant of the patch above because of
+      # clang++: error: unknown argument: '-fsanitize-ignore-for-ubsan-feature=unreachable'
+      ./patches/chromium-155-llvm-22.patch
+    ]
+    ++ lib.optionals (versionRange "149" "158" && stdenv.hostPlatform.isAarch64) [
       # [43731/56364] CXX obj/media/gpu/sandbox/sandbox/hardware_video_decoding_sandbox_hook_linux.o
       # FAILED: [code=1] obj/media/gpu/sandbox/sandbox/hardware_video_decoding_sandbox_hook_linux.o
       # clang++ -MD -MF obj/media/gpu/sandbox/sandbox/hardware_video_decoding_sandbox_hook_linux.o.d [...]
@@ -761,7 +861,7 @@ let
       # both (all) architectures instead.
       ./patches/chromium-151-dawn-use-Go-from-PATH.patch
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "151.0.7922.169" && !ungoogled) [
+    ++ lib.optionals (versionRange "151.0.7922.169" "157" && !ungoogled) [
       # Don't show misleading Terms of Service dialog on first run that literally says [^1]
       #
       # > This Space Intentionally Blank
@@ -773,6 +873,8 @@ let
       # actually worthwhile, we can drop this revert and update our VM test to handle this dialog.
       # Exclude ungoogled-chromium, as it ships its own variant of this patch.
       # [^1]: https://chromium.googlesource.com/chromium/src/+/151.0.7922.169/components/resources/terms/terms_chromium.txt
+      #
+      # Fixed in M157+ thanks to https://chromium-review.googlesource.com/c/chromium/src/+/8500082
       (fetchpatch {
         name = "chromium-151-revert-Show-Linux-first-run-terms-of-service-dialog-by-default.patch";
         # https://chromium-review.googlesource.com/c/chromium/src/+/8257374
@@ -783,7 +885,7 @@ let
         hash = "sha256-d1Zm2flZPG++ROF4CCawn9U8T7/qgZFMHTXArqIShTk=";
       })
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "152") [
+    ++ lib.optionals (versionRange "152" "155") [
       # ERROR at //build/rust/crubit/BUILD.gn:31:19: Unable to load "/build/src/third_party/rust-toolchain/lib/third_party/crubit/BUILD.gn".
       #   public_deps = [ "$crubit_src_dir:cpp_api_from_rust_bindings_cpp_deps" ]
       #                   ^----------------------------------------------------
@@ -818,7 +920,7 @@ let
         hash = "sha256-+5lddQSOJz7XTZanDl3/lqQ7CQhnCVzvUMpxvE3Sz2c=";
       })
     ]
-    ++ lib.optionals (chromiumVersionAtLeast "153") [
+    ++ lib.optionals (versionRange "153" "155") [
       (fetchpatch {
         name = "chromium-153-revert-devtools-frontend-Remove-TSGO-flag.patch";
         # https://chromium-review.googlesource.com/c/devtools/devtools-frontend/+/8193297
@@ -829,7 +931,6 @@ let
         revert = true;
         hash = "sha256-Dip5axpXSJbdGmtS7t81nLCvjRPBSkAuJA4Lo6MFKLw=";
       })
-
     ];
 
     postPatch =
@@ -969,7 +1070,15 @@ let
       ''
       + lib.optionalString (chromiumVersionAtLeast "154") ''
         mkdir -p third_party/typescript/linux-amd64/src
-        ln -sv ${buildPackages.typescript}/lib/typescript third_party/typescript/linux-amd64/src/lib
+        ${
+          if chromiumVersionAtLeast "155" then "cp -rv" else "ln -sv"
+        } ${buildPackages.typescript}/lib/typescript third_party/typescript/linux-amd64/src/lib
+      ''
+      + lib.optionalString (chromiumVersionAtLeast "155") ''
+        chmod u+w -R third_party/typescript/linux-amd64/src/lib
+        patch --strip=1 --directory=third_party/typescript/linux-amd64/src --input=../3pp/patches/typescript_native_preview.patch
+      ''
+      + lib.optionalString (chromiumVersionAtLeast "154") ''
 
         mkdir -p third_party/devtools-frontend/src/third_party/esbuild
         ln -sv ${esbuild}/bin/esbuild third_party/devtools-frontend/src/third_party/esbuild/esbuild
@@ -990,6 +1099,18 @@ let
         ln -sv ${rustPlatform.rustVendorSrc} third_party/rust-toolchain/lib/rustlib/src/rust/library/vendor
 
         ${lib.getExe buildPackages.rustc} -V > third_party/rust-toolchain/VERSION
+      ''
+      + lib.optionalString (chromiumVersionAtLeast "158") ''
+        cp -r ${npmDeps_devtools-frontend} third_party/devtools-frontend/src/node_modules
+        patchShebangs third_party/devtools-frontend/src/node_modules
+      ''
+      + lib.optionalString (!isElectron && chromiumVersionAtLeast "157") ''
+        substituteInPlace third_party/node/package-lock.json \
+          --replace-fail "http://airlock-proxy.uplink.goog:999/npm/artifact-foundry-prod/ah-3p-staging-npm/" "https://registry.npmjs.org/"
+      ''
+      + lib.optionalString (packageName == "chromedriver") ''
+        substituteInPlace third_party/chromium-bidi/package-lock.json \
+          --replace-fail "http://airlock-proxy.uplink.goog:999/npm/artifact-foundry-prod/ah-3p-staging-npm/" "https://registry.npmjs.org/"
       ''
       +
         lib.optionalString (stdenv.hostPlatform == stdenv.buildPlatform && stdenv.hostPlatform.isAarch64)
@@ -1087,6 +1208,14 @@ let
         # TODO: remove opt-out of https://chromium.googlesource.com/chromium/src/+/main/docs/modules.md
         use_clang_modules = false;
       }
+      // lib.optionalAttrs (versionRange "155" "157") {
+        # https://chromium-review.googlesource.com/c/v8/v8/+/8365609
+        v8_use_metagen_instance_types = false;
+      }
+      // lib.optionalAttrs (chromiumVersionAtLeast "157") {
+        # https://chromium-review.googlesource.com/c/v8/v8/+/8524366
+        v8_use_metagen = false;
+      }
       // lib.optionalAttrs (chromiumVersionAtLeast "150") {
         # ERROR at //build/modules/BUILD.gn:80:23: Directory does not exist: /usr/include/
         #     system_headers += expand_directory("${sysroot}/${root_include_dir}", true)
@@ -1135,7 +1264,7 @@ let
         use_pulseaudio = true;
         link_pulseaudio = true;
       }
-      // lib.optionalAttrs (chromiumVersionAtLeast "153") {
+      // lib.optionalAttrs (versionRange "153" "155") {
         use_typescript_go = false;
         devtools_use_typescript_go = false;
       }
@@ -1161,6 +1290,9 @@ let
       # error TS2352: Conversion of type 'Node[]' to type 'TSPropertySignature[]' [...]
       + lib.optionalString (chromiumVersionAtLeast "148") ''
         rm -r third_party/node/node_modules/@types/estree
+      ''
+      + lib.optionalString (packageName == "chromedriver") ''
+        npmRoot=third_party/chromium-bidi npmDeps=${npmDeps_chromium-bidi} npmConfigHook
       ''
       + lib.optionalString (chromiumVersionAtLeast "154") ''
         ${lib.getExe gnrt} gen --for-std "third_party/rust-toolchain/lib/rustlib/src/rust"

@@ -9,16 +9,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "panache";
-  version = "3.12.0";
+  version = "3.19.0";
 
   src = fetchFromGitHub {
     owner = "jolars";
     repo = "panache";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-tm9YUTjSoHHHkQLbk7JZZL6jQ/KPFJzmWuC16UuhnUM=";
+    hash = "sha256-OKqoQISGY+hfLPFxfM+I3xofAwvtn7VNbkpIxNgWjC4=";
   };
 
-  cargoHash = "sha256-IZtOYt8IizHIYac7iGTyZoVK3vvAyC7WwSFoEYMyNBo=";
+  cargoHash = "sha256-ZID/OfMof0s2ZV9zcjFp9qsTREttvQiFbRmt8KzFb/g=";
 
   nativeBuildInputs = [
     installShellFiles

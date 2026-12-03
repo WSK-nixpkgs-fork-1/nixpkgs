@@ -3,6 +3,7 @@
   stdenv,
   fetchFromGitHub,
   fetchsvn,
+  cacert,
   cmake,
   pkg-config,
   makeWrapper,
@@ -108,7 +109,11 @@ stdenv.mkDerivation (finalAttrs: {
     "-include stdexcept"
   ];
 
-  postInstall = lib.optionalString stdenv.hostPlatform.isDarwin ''
+  postInstall = ''
+    rm $out/share/supertuxkart/data/cacert.pem
+    ln -s ${cacert}/etc/ssl/certs/ca-bundle.crt $out/share/supertuxkart/data/cacert.pem
+  ''
+  + lib.optionalString stdenv.hostPlatform.isDarwin ''
     app=$out/Applications/SuperTuxKart.app
 
     mkdir -p "$out"/{bin,Applications}
@@ -197,5 +202,8 @@ stdenv.mkDerivation (finalAttrs: {
     ];
     platforms = lib.platforms.all;
     changelog = "https://github.com/supertuxkart/stk-code/blob/${finalAttrs.version}/CHANGELOG.md";
+    # supertuxkart-server never built on darwin since first introduction in nixpkgs
+    # see https://hydra.nixos.org/build/345422087
+    broken = stdenv.hostPlatform.isDarwin && serverOnly;
   };
 })

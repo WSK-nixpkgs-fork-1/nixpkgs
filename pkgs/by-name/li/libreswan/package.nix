@@ -4,7 +4,7 @@
   fetchurl,
   nixosTests,
   pkg-config,
-  systemd,
+  systemdLibs,
   gmp,
   unbound,
   bison,
@@ -51,11 +51,11 @@ in
 
 stdenv.mkDerivation rec {
   pname = "libreswan";
-  version = "5.4";
+  version = "5.4.2";
 
   src = fetchurl {
     url = "https://download.libreswan.org/libreswan-${version}.tar.gz";
-    hash = "sha256-0mNAz2JTFsyRJ+BbOSIUokoQiJ9PHZlAwupkurcQqFU=";
+    hash = "sha256-hmCMFhl0bfrdt1RXNy5r2c/XEzRZJhPu/BQKvuV5oZ0=";
   };
 
   strictDeps = true;
@@ -71,7 +71,7 @@ stdenv.mkDerivation rec {
   ];
 
   buildInputs = [
-    systemd
+    systemdLibs
     coreutils
     gnused
     gawk

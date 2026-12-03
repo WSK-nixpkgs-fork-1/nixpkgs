@@ -12,15 +12,13 @@ buildPythonPackage (finalAttrs: {
   version = "0.4.5.1";
   pyproject = true;
 
-  __structuredAttrs = true;
-
   src = fetchFromForgejo {
     domain = "code.larus.se";
     owner = "lmas";
     repo = "opensimplex";
     rev = "v${finalAttrs.version}";
     forceFetchGit = true;
-    sha256 = "sha256-pM/vazhFfMip4G31Zj6jv02lEGVYymYCpCVz6sGBwVw=";
+    hash = "sha256-pM/vazhFfMip4G31Zj6jv02lEGVYymYCpCVz6sGBwVw=";
   };
 
   build-system = [ setuptools ];

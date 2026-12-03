@@ -7,8 +7,8 @@ vscode-utils.buildVscodeMarketplaceExtension {
   mktplcRef = {
     name = "air-vscode";
     publisher = "posit";
-    version = "0.28.0";
-    hash = "sha256-/B5Qzbndk4l+PyEWlODfIOkBPSVrh6Qi3gFrNmUjykE=";
+    version = "0.32.0";
+    hash = "sha256-T4EIe4ii/tBwJk84f6SiRVoXae95jlFCm31H3yx/CLM=";
   };
   patchPhase = ''
     runHook prePatch

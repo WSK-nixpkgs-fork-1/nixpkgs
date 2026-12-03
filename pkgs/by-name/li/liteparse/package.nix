@@ -4,6 +4,7 @@
   rustPlatform,
   fetchFromGitHub,
   fetchurl,
+  aws-lc,
   cmake,
   makeWrapper,
   nix-update-script,
@@ -13,6 +14,7 @@
   writableTmpDirAsHomeHook,
   leptonica,
   tesseract,
+  zstd,
 }:
 
 let
@@ -64,14 +66,14 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "liteparse";
-  version = "2.14.6";
+  version = "2.18.0";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "run-llama";
     repo = "liteparse";
     tag = "crates-v${finalAttrs.version}";
-    hash = "sha256-sEZYU41C3AzVJBtDlJFhtU+L1zhx25y1UAF3e5b4kXg=";
+    hash = "sha256-Wx3M6IQeQG0NrrW/XgcfDiLvXP+AU6kf+47X+DgpnUw=";
   };
 
   postPatch = ''
@@ -102,11 +104,13 @@ rustPlatform.buildRustPackage (finalAttrs: {
   ];
 
   buildInputs = [
+    aws-lc
     openssl
     tesseract
+    zstd
   ];
 
-  cargoHash = "sha256-LUiE4bAEhsP98LuCp7qhJS+ybg5qSQVdIfF6lDruO+U=";
+  cargoHash = "sha256-YjSQDsbvq5tCBi/tO6WhYiqTlkrhztw/X8mWkhLyey8=";
   cargoBuildFlags = [
     "--package"
     "liteparse"

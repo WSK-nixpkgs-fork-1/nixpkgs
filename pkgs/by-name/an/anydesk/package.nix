@@ -4,8 +4,6 @@
   fetchurl,
   makeWrapper,
   makeDesktopItem,
-  writeShellScript,
-  jq,
   atk,
   cairo,
   gdk-pixbuf,
@@ -31,6 +29,7 @@
   libice,
   libxkbfile,
   libxcb,
+  libevdev,
   minizip,
   net-tools,
   lsb-release,
@@ -88,6 +87,7 @@ stdenv.mkDerivation (finalAttrs: {
     pulseaudio
     libxcb
     libxkbfile
+    libevdev
     libx11
     libxdamage
     libxext
@@ -161,9 +161,7 @@ stdenv.mkDerivation (finalAttrs: {
       --set GTK_THEME Adwaita
   '';
 
-  passthru = {
-    updateScript = ./update.sh;
-  };
+  passthru.updateScript = ./update.sh;
 
   meta = {
     inherit description;

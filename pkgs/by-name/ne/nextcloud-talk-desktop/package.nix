@@ -24,7 +24,7 @@
   gtk3,
   libGL,
   libglvnd,
-  systemd,
+  systemdLibs,
   patchelf,
   undmg,
   makeWrapper,
@@ -33,11 +33,11 @@
 }:
 let
   pname = "nextcloud-talk-desktop";
-  version = "2.3.2"; # Ensure both hashes (Linux and Darwin) are updated!
+  version = "2.3.5"; # Ensure both hashes (Linux and Darwin) are updated!
 
   hashes = {
-    linux = "sha256-F1PIsiMd+Ve9SX31PRB9D+cbsPZzJof6Yvq70CeqCm4=";
-    darwin = "sha256-0/Q6ybJFMxIguwppAwXVylyevdRqcK1xrI/dpwrFhmA=";
+    linux = "sha256-NbaiCkt7Xay8M2/BV3iHQTDEeXLud5cHyDuOZYpE6rQ=";
+    darwin = "sha256-X8nNpT7X06lMwdnv5O4RUFqBx3a+G7TjQGLnB4FhOqM=";
   };
 
   # Only x86_64-linux is supported with Darwin support being universal
@@ -110,7 +110,7 @@ let
     runtimeDependencies = [
       # Required to launch the application and proceed past the zygote_linux fork() process
       # Fixes `Zygote could not fork`
-      systemd
+      systemdLibs
 
       # Fixes input/output audio device selection
       libpulseaudio
@@ -128,6 +128,7 @@ let
         exec = finalAttrs.meta.mainProgram;
         icon = "nextcloud-talk-desktop";
         categories = [ "Chat" ];
+        startupWMClass = "com.nextcloud.talk";
       })
     ];
 

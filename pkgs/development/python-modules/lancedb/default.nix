@@ -5,8 +5,10 @@
   fetchFromGitHub,
   rustPlatform,
   pythonAtLeast,
+  pkgs,
 
   # buildInputs
+  aws-lc,
   openssl,
 
   # nativeBuildInputs
@@ -27,6 +29,7 @@
   # tests
   aiohttp,
   boto3,
+  cacert,
   datafusion,
   duckdb,
   pandas,
@@ -40,22 +43,21 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "lancedb";
-  version = "0.39.0";
+  version = "0.41.0";
   pyproject = true;
-  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "lancedb";
     repo = "lancedb";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-4Sa6LIpUI2Gv0kFxX4ylFkXj9qghMWMvdX/2Cqd4AWM=";
+    hash = "sha256-abf4D6TSdeyxJyjengqus5zW/sef0/NfsvxrxDFjEVw=";
   };
 
   buildAndTestSubdir = "python";
 
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit (finalAttrs) pname version src;
-    hash = "sha256-CAMygfYyQmg5L/IvBdMnUtJ1BT/o2YVN5rY5IiTxRF8=";
+    hash = "sha256-znaeSv/jsHoJk8sqPZck8RmJs8La4KBUg05foG28O/I=";
   };
 
   # `lance-linalg`'s AVX-512 VNNI u8-distance kernels call `_mm512_dpbusd_epi32` /
@@ -76,6 +78,18 @@ buildPythonPackage (finalAttrs: {
 
     substituteInPlace "$lanceDistance/cosine_u8.rs" \
       --replace-fail "return |a, b| unsafe { x86::cosine_u8_accum_avx512_vnni(a, b) };" ""
+  ''
+  # Same for `lance-index`'s pairwise BQ/SQ kernels: make their AVX-512 VNNI dispatch
+  # statically false so that the scalar fallbacks are always used.
+  + ''
+    lanceVector=("$cargoDepsCopy"/source-registry-0/lance-index-*/src/vector)
+
+    substituteInPlace "$lanceVector/bq/pairwise.rs" \
+      --replace-fail "if simd && *x86::HAS_AVX512_VNNI {" "if false {"
+
+    substituteInPlace "$lanceVector/sq/pairwise.rs" \
+      --replace-fail "dim <= MAX_BATCHED_DIM && has_vnni" "false && dim <= MAX_BATCHED_DIM && has_vnni" \
+      --replace-fail "if self.batched {" "if false {"
   '';
 
   build-system = [ rustPlatform.maturinBuildHook ];
@@ -87,7 +101,9 @@ buildPythonPackage (finalAttrs: {
   ];
 
   buildInputs = [
+    aws-lc
     openssl
+    (pkgs.__splicedPackages.zstd or pkgs.zstd)
   ];
 
   dependencies = [
@@ -108,6 +124,8 @@ buildPythonPackage (finalAttrs: {
   nativeCheckInputs = [
     aiohttp
     boto3
+    # reqwest panics with "No CA certificates were loaded from the system" otherwise
+    cacert
     datafusion
     duckdb
     pandas
@@ -140,9 +158,20 @@ buildPythonPackage (finalAttrs: {
     # Failed: DID NOT RAISE <class 'Exception'>
     "test_merge_insert"
 
+    # Flaky: writes a module next to an already-imported one without invalidating the import caches
+    # ModuleNotFoundError: No module named 'fx_uses_local'
+    "test_local_module_outside_code_warns_at_registration"
+
+    # Runs `python -I` in a subprocess, which ignores PYTHONPATH:
+    # ModuleNotFoundError: No module named 'pyarrow'
+    "test_shared_helpers_construct_state_on_every_path"
+
     # TypeError: FFILanceTableProvider.__datafusion_table_provider__() missing 1 required positional
     # argument: 'session'
     "test_sql_query"
+
+    # AssertionError: the LanceDB native extension must use rustls ...
+    "test_native_extension_does_not_link_openssl"
   ]
   ++ lib.optionals (pythonAtLeast "3.14") [
     # TypeError: Converting Pydantic type to Arrow Type: unsupported type

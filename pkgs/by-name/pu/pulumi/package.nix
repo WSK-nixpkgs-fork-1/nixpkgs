@@ -17,18 +17,18 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "pulumi";
-  version = "3.263.0";
+  version = "3.273.0";
 
   src = fetchFromGitHub {
     owner = "pulumi";
     repo = "pulumi";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-rQGmzW8RnVLpyxNs03kL4mSg/1tIvw8f4T2jGZ+khnQ=";
+    hash = "sha256-3oTzIgMcrHujogWPbo2lJfw9n/BEc/nxUyAu+WMXEUA=";
     # Some tests rely on checkout directory name
     name = "pulumi";
   };
 
-  vendorHash = "sha256-6BR4KFM5DkGwqIW4omRZHsq2AfJ9/r0gr6qxtKXFxc8=";
+  vendorHash = "sha256-2gshVmFPjQ+IAXQb8EC02CD8NyfF/UhpIy8wrANx9Aw=";
 
   sourceRoot = "${finalAttrs.src.name}/pkg";
 
@@ -171,6 +171,9 @@ buildGoModule (finalAttrs: {
 
         # Requires unavailable access token.
         "TestRunNewYesWithAILanguage"
+
+        # Requires a logged-in backend (fails with "PULUMI_ACCESS_TOKEN must be set").
+        "TestWatchRemovalError"
       ]
     }$"
   ];

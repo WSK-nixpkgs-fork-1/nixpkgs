@@ -29,15 +29,14 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "dm-control";
-  version = "1.0.47";
+  version = "1.0.53";
   pyproject = true;
-  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "google-deepmind";
     repo = "dm_control";
-    tag = "v${finalAttrs.version}";
-    hash = "sha256-EncReLuIT4WClcsfi5K/KWFw9o5RLywJ15CCTlNgwXg=";
+    tag = finalAttrs.version;
+    hash = "sha256-tr+TNMqMLN15ojtY3xML5yKB6BO28kPVssUV0OsITCc=";
   };
 
   build-system = [

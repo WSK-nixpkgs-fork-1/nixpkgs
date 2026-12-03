@@ -6,14 +6,14 @@
 
 buildGoModule (finalAttrs: {
   pname = "nix-graph";
-  version = "0.1.1";
+  version = "0.1.3";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "AlexAntonik";
     repo = "nix-graph";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-gXeZzGAZeUh9F4tLZ4wKrJbEuY6XrqWfgnmpYyE0C00=";
+    hash = "sha256-FcffE4t+coDvsVDEu4SMfKP903I1UhWBDfvooJGY0vM=";
   };
 
   vendorHash = null;

@@ -10,7 +10,7 @@
   makeDesktopItem,
   copyDesktopItems,
   darwin,
-  pnpm_10,
+  pnpm_12,
   pnpmConfigHook,
   nodejs,
   perl,
@@ -33,9 +33,9 @@ stdenv.mkDerivation (finalAttrs: {
       src
       sourceRoot
       ;
-    pnpm = pnpm_10;
-    fetcherVersion = 4;
-    hash = "sha256-RpME/0lU8i+D8erEkTfA0cXrEs8LRZvNdfU8e3X366Y=";
+    pnpm = pnpm_12;
+    fetcherVersion = 5;
+    hash = "sha256-ULETUJKnz4y13hic+YD0SX6/gUT2WOseZkQGIKYwLJY=";
   };
 
   env = {
@@ -46,7 +46,7 @@ stdenv.mkDerivation (finalAttrs: {
     makeWrapper
     nodejs
     perl
-    pnpm_10
+    pnpm_12
     pnpmConfigHook
     frontend
   ]

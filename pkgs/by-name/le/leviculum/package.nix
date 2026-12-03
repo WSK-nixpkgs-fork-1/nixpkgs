@@ -1,9 +1,10 @@
 {
   lib,
   rustPlatform,
-  fetchFromGitea,
+  fetchFromCodeberg,
   pkg-config,
   udev,
+  sqlite,
   versionCheckHook,
   nix-update-script,
 }:
@@ -13,8 +14,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   version = "0.9.0";
   __structuredAttrs = true;
 
-  src = fetchFromGitea {
-    domain = "codeberg.org";
+  src = fetchFromCodeberg {
     owner = "Lew_Palm";
     repo = "leviculum";
     tag = "v${finalAttrs.version}";
@@ -30,6 +30,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   buildInputs = [
     udev
+    sqlite
   ];
 
   # Most of the tests are failing, I couldn't figure out how to fix them, so I disable them for now.

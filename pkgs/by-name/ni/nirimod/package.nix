@@ -13,16 +13,14 @@
 
 python3Packages.buildPythonApplication {
   pname = "nirimod";
-  version = "0-unstable-2026-09-19";
+  version = "0-unstable-2026-11-13";
   pyproject = true;
-
-  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "srinivasr";
     repo = "nirimod";
-    rev = "e8517343f801e109817f43d34734bb50a91e9639";
-    hash = "sha256-BLjCRusVbxF/ZEnn2SkHSREjQnYWW9SP5kt1ZJLl4LU=";
+    rev = "cacb543eabeb09f5a43a48cc764001294e3903b6";
+    hash = "sha256-L0QZoMtwhpEXYtKU4N5tQgtBWSqzyo6U0D0FrJmZcgQ=";
   };
 
   build-system = [ python3Packages.hatchling ];

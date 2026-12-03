@@ -25,12 +25,13 @@ buildPythonPackage rec {
   pname = "mlx-metal";
   inherit (wheelSources) version;
   format = "wheel";
-  __structuredAttrs = true;
 
   src = srcs.${macosVariant} or (throw "mlx-metal: unsupported macOS wheel variant ${macosVariant}");
 
   passthru = {
     inherit macosVariant srcs;
+    # The bot requires a Linux build, but these wheels only support Darwin.
+    # nixpkgs-update: no auto update
     updateScript = callPackage ./update-wheels.nix { };
   };
 

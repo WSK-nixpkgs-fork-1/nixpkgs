@@ -4,12 +4,12 @@
   fetchFromGitHub,
   lib,
   nix-update-script,
-  swiftPackages,
+  open-apple-macros,
+  stdenv,
+  swift,
 }:
 
 let
-  inherit (swiftPackages) stdenv swift;
-
   blueSocket = stdenv.mkDerivation (finalAttrs: {
     pname = "blue-socket";
     version = "2.0.4";
@@ -42,9 +42,10 @@ let
         -swift-version 5 \
         -emit-library \
         -emit-module \
+        -target ${stdenv.hostPlatform.swift.triple} \
         -module-name Socket \
         -emit-module-path "$buildDir/Socket.swiftmodule" \
-        -Xlinker -install_name -Xlinker "$out/lib/swift/libSocket.dylib" \
+        -Xlinker -install_name -Xlinker "$out/lib/libSocket.dylib" \
         Sources/Socket/*.swift \
         -o "$buildDir/libSocket.dylib"
 
@@ -54,9 +55,9 @@ let
     installPhase = ''
       runHook preInstall
 
-      mkdir -p "$out/lib/swift"
-      cp build/libSocket.dylib "$out/lib/swift/"
-      cp build/Socket.* "$out/lib/swift/"
+      mkdir -p "$out/lib/swift/macosx"
+      cp build/libSocket.dylib "$out/lib"
+      cp build/Socket.* "$out/lib/swift/macosx"
 
       runHook postInstall
     '';
@@ -97,10 +98,6 @@ stdenv.mkDerivation (finalAttrs: {
     hash = "sha256-lEWbZ/FvxtlY4VnFRk//tDeVrW9+udyJ+hbUsG61jhI=";
   };
 
-  # Keep SettingsView unchanged, but open it through a regular WindowGroup.
-  # @Environment(\.openSettings) does not compile with nixpkgs' SwiftUI SDK.
-  patches = [ ./settings-window.patch ];
-
   nativeBuildInputs = [
     swift
     actool
@@ -123,11 +120,14 @@ stdenv.mkDerivation (finalAttrs: {
     done < <(find SwipeAeroSpace -name '*.swift' -print0)
 
     swiftc \
+      -I${lib.getDev blueSocket}/lib/swift/${stdenv.hostPlatform.swift.platform} \
+      -external-plugin-path ${open-apple-macros}/lib/swift/host/plugins#${open-apple-macros}/libexec/swift/plugins/OpenAppleMacrosServer \
+      -disable-sandbox \
       -O \
       -swift-version 5 \
       -parse-as-library \
       -module-name SwipeAeroSpace \
-      -Xlinker -platform_version -Xlinker macos -Xlinker 13.5 -Xlinker 26.0 \
+      -target ${stdenv.hostPlatform.swift.triple} \
       -framework AppKit \
       -framework Cocoa \
       -framework SwiftUI \

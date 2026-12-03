@@ -17,13 +17,15 @@
 
 buildGoModule (finalAttrs: {
   pname = "cri-o";
-  version = "1.37.1";
+  version = "1.37.4";
+
+  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "cri-o";
     repo = "cri-o";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-9DJrYsX9t7fCi8mYfRgutdSen6oBR800SAS4R8kIueE=";
+    hash = "sha256-vDPBVt4ToI4YEiHqSTjq1NFR6e9oz9tyi+axKmTG1Ow=";
   };
   vendorHash = null;
 
