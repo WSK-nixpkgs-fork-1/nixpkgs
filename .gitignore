@@ -41,6 +41,6 @@ update-git-commits.txt
 # JetBrains IDEA module declaration file
 /nixpkgs.iml
 
-.git-credentails
+.git-credentials
 # Usually used for manual backports
 .worktree/
